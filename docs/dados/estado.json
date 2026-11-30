@@ -1,35 +1,35 @@
 {
- "gerado_em": "2026-11-28T13:00:27-03:00",
+ "gerado_em": "2026-11-30T10:04:30-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1091,
-  "quando": "2026-11-28T13:00:17-03:00",
+  "id": 1092,
+  "quando": "2026-11-30T10:04:29-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-11-28T13:01:00-03:00",
-  "navios_portal": 247,
-  "navios_monitorados": 10,
+  "emissao_portal": "2026-11-30T10:06:00-03:00",
+  "navios_portal": 235,
+  "navios_monitorados": 9,
   "erro": null
  },
- "ultima_coleta_ok": "2026-11-28T13:00:17-03:00",
- "emissao_portal": "2026-11-28T13:01:00-03:00",
+ "ultima_coleta_ok": "2026-11-30T10:04:29-03:00",
+ "emissao_portal": "2026-11-30T10:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-11-28T13:00:00-03:00",
+  "atualizacao": "2026-11-30T10:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
    "duv": "0560482026",
-   "saldo_total": 46000.0,
+   "embarcacao": "STI JARDINS",
+   "saldo_total": 15247.98,
+   "imo": "9794446",
+   "marca_programacao": null,
    "berco": 141,
-   "loa": 183.34,
    "dwt": 49990.0,
    "programacao": 81288,
-   "imo": "9794446",
-   "embarcacao": "STI JARDINS",
-   "marca_programacao": null,
+   "loa": 183.34,
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -42,13 +42,13 @@
      "atracacao": "2026-11-28T07:55:00-03:00",
      "chegada": null,
      "janela_inicio": "2026-11-28T07:55:00-03:00",
-     "janela_fim": "2026-11-29T13:48:00-03:00",
-     "prancha": 15000.0,
-     "tons_dia": 0.0,
+     "janela_fim": "2026-12-02T01:47:00-03:00",
+     "prancha": 5056.62,
+     "tons_dia": 5668.0,
      "unidade": "t",
      "previsto": 15507.0,
-     "realizado": 0.0,
-     "saldo_operador": 15507.0
+     "realizado": 12858.0,
+     "saldo_operador": 2649.46
     },
     {
      "bordo": "BB",
@@ -58,14 +58,14 @@
      "mercadoria": "OLEO DIESEL",
      "atracacao": "2026-11-28T07:55:00-03:00",
      "chegada": null,
-     "janela_inicio": null,
-     "janela_fim": null,
-     "prancha": null,
+     "janela_inicio": "2026-11-28T07:55:00-03:00",
+     "janela_fim": "2026-12-02T16:48:00-03:00",
+     "prancha": 2243.79,
      "tons_dia": 0.0,
      "unidade": "t",
      "previsto": 6881.0,
-     "realizado": 0.0,
-     "saldo_operador": 6881.0
+     "realizado": 5694.0,
+     "saldo_operador": 1186.52
     },
     {
      "bordo": "BB",
@@ -75,14 +75,14 @@
      "mercadoria": "OLEO DIESEL",
      "atracacao": "2026-11-28T07:55:00-03:00",
      "chegada": null,
-     "janela_inicio": null,
-     "janela_fim": null,
-     "prancha": null,
-     "tons_dia": 0.0,
+     "janela_inicio": "2026-11-28T07:55:00-03:00",
+     "janela_fim": "2026-12-02T20:35:00-03:00",
+     "prancha": 7699.56,
+     "tons_dia": 12200.0,
      "unidade": "t",
      "previsto": 23612.0,
-     "realizado": 0.0,
-     "saldo_operador": 23612.0
+     "realizado": 12200.0,
+     "saldo_operador": 11412.0
     }
    ],
    "chegada": null,
@@ -91,7 +91,7 @@
    "etb": null,
    "janela_inicio": "2026-11-28T07:55:00-03:00",
    "desatracacao": null,
-   "janela_fim": "2026-11-29T13:48:00-03:00",
+   "janela_fim": "2026-12-02T20:35:00-03:00",
    "mercadoria": "OLEO DIESEL",
    "operadores": [
     "CATTALINI",
@@ -102,7 +102,7 @@
    "sentido": "Imp",
    "unidade": "t",
    "previsto": 46000.0,
-   "realizado": 0.0,
+   "realizado": 30752.02,
    "marcos": {
     "eta_inicial": "2026-11-28T07:00:00-03:00",
     "eta": "2026-11-28T00:30:00-03:00",
@@ -115,34 +115,34 @@
     },
     "atracacao": "2026-11-28T07:55:00-03:00",
     "ultima_atracacao": "2026-11-28T07:55:00-03:00",
-    "realizado": 0.0
+    "realizado": 30752.02
    },
    "primeira_vez": "2026-11-23T13:12:11-03:00",
    "manobras": [
     {
-     "quando": "2026-11-30T07:00:00-03:00",
+     "quando": "2026-11-30T15:00:00-03:00",
      "tipo": "desatracacao",
      "rotulo": "Desatracação",
-     "codigo": "DS",
+     "codigo": "DF",
      "berco": 141,
      "bordo": "BB",
      "local": "P2EXT BB",
-     "situacao": "PREVISTA",
+     "situacao": "A CONFIRMAR",
      "casou_por": "imo"
     }
    ]
   },
   {
    "duv": "0561182026",
+   "embarcacao": "WITHAM",
+   "imo": "9865764",
+   "marca_programacao": null,
    "berco": 141,
-   "loa": 183.06,
    "dwt": 49999.0,
    "programacao": 81301,
-   "calado_saida": 9.5,
    "calado_chegada": 8.5,
-   "imo": "9865764",
-   "embarcacao": "WITHAM",
-   "marca_programacao": null,
+   "calado_saida": 9.5,
+   "loa": 183.06,
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -190,19 +190,31 @@
     "chegada": "2026-11-27T17:00:00-03:00"
    },
    "primeira_vez": "2026-11-23T13:12:11-03:00",
-   "manobras": []
+   "manobras": [
+    {
+     "quando": "2026-11-30T15:30:00-03:00",
+     "tipo": "atracacao",
+     "rotulo": "Atracação",
+     "codigo": "EA",
+     "berco": 141,
+     "bordo": "QB",
+     "local": "P2EXT QB",
+     "situacao": "A CONFIRMAR",
+     "casou_por": "imo"
+    }
+   ]
   },
   {
-   "duv": null,
+   "duv": "0573102026",
+   "embarcacao": "AEGEAN C",
+   "imo": "1019773",
+   "marca_programacao": null,
    "berco": 141,
-   "loa": 182.9,
    "dwt": 50158.6,
    "programacao": 81364,
-   "calado_saida": 9.0,
    "calado_chegada": 10.0,
-   "imo": "1019773",
-   "embarcacao": "AEGEAN C",
-   "marca_programacao": null,
+   "calado_saida": 9.0,
+   "loa": 182.9,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -249,15 +261,15 @@
   },
   {
    "duv": null,
+   "embarcacao": "PS SINGAPORE",
+   "imo": "9828156",
+   "marca_programacao": null,
    "berco": 141,
-   "loa": 183.06,
    "dwt": 49999.0,
    "programacao": 81367,
-   "calado_saida": 7.0,
    "calado_chegada": 10.0,
-   "imo": "9828156",
-   "embarcacao": "PS SINGAPORE",
-   "marca_programacao": null,
+   "calado_saida": 7.0,
+   "loa": 183.06,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -304,15 +316,15 @@
   },
   {
    "duv": null,
+   "embarcacao": "BUENA CONFIANZA",
+   "imo": "9759264",
+   "marca_programacao": null,
    "berco": 142,
-   "loa": 119.95,
    "dwt": 8764.0,
    "programacao": 81174,
-   "calado_saida": 6.0,
    "calado_chegada": 7.0,
-   "imo": "9759264",
-   "embarcacao": "BUENA CONFIANZA",
-   "marca_programacao": null,
+   "calado_saida": 6.0,
+   "loa": 119.95,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -359,15 +371,15 @@
   },
   {
    "duv": "0546542026",
+   "embarcacao": "ISABELLA KOSAN",
+   "imo": "9342384",
+   "marca_programacao": null,
    "berco": 142,
-   "loa": 115.0,
    "dwt": 8586.0,
    "programacao": 81211,
-   "calado_saida": 7.0,
    "calado_chegada": 7.0,
-   "imo": "9342384",
-   "embarcacao": "ISABELLA KOSAN",
-   "marca_programacao": null,
+   "calado_saida": 7.0,
+   "loa": 115.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -413,95 +425,16 @@
    "manobras": []
   },
   {
-   "duv": "0548792026",
-   "saldo_total": 697.6,
-   "berco": 142,
-   "loa": 155.0,
-   "dwt": 17739.0,
-   "programacao": 81214,
-   "imo": "9458157",
-   "embarcacao": "GAZ SYNERGY",
-   "marca_programacao": "REA",
-   "categoria": "atracado",
-   "reatracacao": false,
-   "cargas": [
-    {
-     "bordo": "BE",
-     "sentido": "Imp",
-     "agencia": "LACHMANN",
-     "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
-     "mercadoria": "GLP",
-     "atracacao": "2026-11-27T19:30:00-03:00",
-     "chegada": "2026-11-18T18:30:00-03:00",
-     "janela_inicio": "2026-11-27T19:30:00-03:00",
-     "janela_fim": "2026-11-29T21:14:00-03:00",
-     "prancha": 2800.0,
-     "tons_dia": 2050.0,
-     "unidade": "t",
-     "previsto": 9251.0,
-     "realizado": 8553.0,
-     "saldo_operador": 697.6
-    }
-   ],
-   "chegada": "2026-11-18T18:30:00-03:00",
-   "atracacao": "2026-11-27T19:30:00-03:00",
-   "eta": null,
-   "etb": null,
-   "janela_inicio": "2026-11-27T19:30:00-03:00",
-   "desatracacao": null,
-   "janela_fim": "2026-11-29T21:14:00-03:00",
-   "mercadoria": "GLP",
-   "operadores": [
-    "PETROBRAS TRANSPORTE S.A - TRANSPETRO"
-   ],
-   "agencia": "LACHMANN",
-   "sentido": "Imp",
-   "unidade": "t",
-   "previsto": 9251.0,
-   "realizado": 8553.4,
-   "marcos": {
-    "eta_inicial": "2026-11-21T07:00:00-03:00",
-    "eta": "2026-11-18T19:00:00-03:00",
-    "previsto": 9251.0,
-    "unidade": "t",
-    "visto_como": {
-     "esperado": "2026-11-13T18:04:28-03:00",
-     "ao_largo": "2026-11-19T13:22:44-03:00",
-     "programado": "2026-11-20T14:04:28-03:00",
-     "atracado": "2026-11-22T15:04:27-03:00"
-    },
-    "chegada": "2026-11-18T18:30:00-03:00",
-    "atracacao": "2026-11-22T13:45:00-03:00",
-    "ultima_atracacao": "2026-11-27T19:30:00-03:00",
-    "realizado": 8553.4,
-    "desatracacao": "2026-11-24T04:20:00-03:00"
-   },
-   "primeira_vez": "2026-11-13T18:04:28-03:00",
-   "manobras": [
-    {
-     "quando": "2026-11-28T14:30:00-03:00",
-     "tipo": "desatracacao",
-     "rotulo": "Desatracação",
-     "codigo": "DS",
-     "berco": 142,
-     "bordo": "BE",
-     "local": "P2INT BE",
-     "situacao": "A CONFIRMAR",
-     "casou_por": "imo"
-    }
-   ]
-  },
-  {
    "duv": "0562452026",
+   "embarcacao": "CRISTALLINA",
+   "imo": "1022718",
+   "marca_programacao": null,
    "berco": 142,
-   "loa": 183.06,
    "dwt": 49999.0,
    "programacao": 81332,
-   "calado_saida": 8.35,
    "calado_chegada": 11.45,
-   "imo": "1022718",
-   "embarcacao": "CRISTALLINA",
-   "marca_programacao": null,
+   "calado_saida": 8.35,
+   "loa": 183.06,
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -511,7 +444,7 @@
      "agencia": "NORTH STAR",
      "operador": "TERIN",
      "mercadoria": "OLEOS BRUTOS DE PETROLEO",
-     "chegada": null,
+     "chegada": "2026-11-29T08:30:00-03:00",
      "etb": null,
      "janela_inicio": null,
      "janela_fim": null,
@@ -520,7 +453,7 @@
      "unidade": "t"
     }
    ],
-   "chegada": null,
+   "chegada": "2026-11-29T08:30:00-03:00",
    "atracacao": null,
    "eta": null,
    "etb": null,
@@ -544,22 +477,46 @@
     "visto_como": {
      "esperado": "2026-11-23T17:04:28-03:00",
      "programado": "2026-11-28T13:00:17-03:00"
-    }
+    },
+    "chegada": "2026-11-29T08:30:00-03:00"
    },
    "primeira_vez": "2026-11-23T17:04:28-03:00",
-   "manobras": []
+   "manobras": [
+    {
+     "quando": "2026-11-30T07:45:00-03:00",
+     "tipo": "atracacao",
+     "rotulo": "Atracação",
+     "codigo": "EA",
+     "berco": 142,
+     "bordo": "BE",
+     "local": "P2INT BE",
+     "situacao": "EM ANDAMENTO",
+     "casou_por": "imo"
+    },
+    {
+     "quando": "2026-12-03T19:00:00-03:00",
+     "tipo": "desatracacao",
+     "rotulo": "Desatracação",
+     "codigo": "DS",
+     "berco": 142,
+     "bordo": "BE",
+     "local": "P2INT BE",
+     "situacao": "PREVISTA",
+     "casou_por": "imo"
+    }
+   ]
   },
   {
    "duv": "0565292026",
+   "embarcacao": "DART",
+   "imo": "9697222",
+   "marca_programacao": null,
    "berco": 142,
-   "loa": 183.2,
    "dwt": 44999.0,
    "programacao": 81340,
-   "calado_saida": 9.0,
    "calado_chegada": 8.0,
-   "imo": "9697222",
-   "embarcacao": "DART",
-   "marca_programacao": null,
+   "calado_saida": 9.0,
+   "loa": 183.2,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -606,6 +563,27 @@
   }
  ],
  "historico": [
+  {
+   "programacao": 81214,
+   "embarcacao": "GAZ SYNERGY",
+   "imo": "9458157",
+   "berco": 142,
+   "situacao": "despachado",
+   "mercadoria": "GLP",
+   "sentido": "Imp",
+   "operadores": [
+    "PETROBRAS TRANSPORTE S.A - TRANSPETRO"
+   ],
+   "agencia": "LACHMANN",
+   "previsto": 9251.0,
+   "unidade": "t",
+   "chegada": "2026-11-18T18:30:00-03:00",
+   "atracacao": "2026-11-22T13:45:00-03:00",
+   "desatracacao": "2026-11-28T14:50:00-03:00",
+   "espera_h": 91.2,
+   "estadia_berco_h": 145.1,
+   "ultima_vez": "2026-11-30T10:04:29-03:00"
+  },
   {
    "programacao": 81209,
    "embarcacao": "AEGEAN C",
@@ -1770,6 +1748,56 @@
   }
  ],
  "eventos": [
+  {
+   "quando": "2026-11-30T10:04:29-03:00",
+   "programacao": 81332,
+   "embarcacao": "CRISTALLINA",
+   "berco": 142,
+   "tipo": "manobra",
+   "de": null,
+   "para": "PREVISTA",
+   "descricao": "Praticagem: desatracação no berço 142 prevista para 03/12 às 19:00 (prevista)"
+  },
+  {
+   "quando": "2026-11-30T10:04:29-03:00",
+   "programacao": 81301,
+   "embarcacao": "WITHAM",
+   "berco": 141,
+   "tipo": "manobra",
+   "de": null,
+   "para": "A CONFIRMAR",
+   "descricao": "Praticagem: atracação no berço 141 prevista para 30/11 às 15:30 (a confirmar)"
+  },
+  {
+   "quando": "2026-11-30T10:04:29-03:00",
+   "programacao": 81288,
+   "embarcacao": "STI JARDINS",
+   "berco": 141,
+   "tipo": "manobra",
+   "de": null,
+   "para": "A CONFIRMAR",
+   "descricao": "Praticagem: desatracação no berço 141 prevista para 30/11 às 15:00 (a confirmar)"
+  },
+  {
+   "quando": "2026-11-30T10:04:29-03:00",
+   "programacao": 81332,
+   "embarcacao": "CRISTALLINA",
+   "berco": 142,
+   "tipo": "manobra",
+   "de": null,
+   "para": "EM ANDAMENTO",
+   "descricao": "Praticagem: atracação no berço 142 prevista para 30/11 às 07:45 (em andamento)"
+  },
+  {
+   "quando": "2026-11-30T10:04:29-03:00",
+   "programacao": 81214,
+   "embarcacao": "GAZ SYNERGY",
+   "berco": 142,
+   "tipo": "status",
+   "de": "atracado",
+   "para": "despachado",
+   "descricao": "GAZ SYNERGY desatracou / despachado"
+  },
   {
    "quando": "2026-11-28T13:00:17-03:00",
    "programacao": 81367,
@@ -3719,56 +3747,6 @@
    "de": "2026-11-09T19:30:00-03:00",
    "para": "2026-11-09T19:42:00-03:00",
    "descricao": "Praticagem: desatracação no berço 142 remarcada de 09/11 às 19:30 para 09/11 às 19:42"
-  },
-  {
-   "quando": "2026-11-09T21:11:34-03:00",
-   "programacao": 81053,
-   "embarcacao": "MERSEY",
-   "berco": 142,
-   "tipo": "status",
-   "de": "atracado",
-   "para": "despachado",
-   "descricao": "MERSEY desatracou / despachado"
-  },
-  {
-   "quando": "2026-11-09T17:04:27-03:00",
-   "programacao": 81094,
-   "embarcacao": "GAZ SYNERGY",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": "2026-11-09T18:00:00-03:00",
-   "para": "2026-11-10T02:00:00-03:00",
-   "descricao": "Praticagem: atracação no berço 142 remarcada de 09/11 às 18:00 para 10/11 às 02:00"
-  },
-  {
-   "quando": "2026-11-09T17:04:27-03:00",
-   "programacao": 81053,
-   "embarcacao": "MERSEY",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": "2026-11-09T17:30:00-03:00",
-   "para": "2026-11-09T19:30:00-03:00",
-   "descricao": "Praticagem: desatracação no berço 142 remarcada de 09/11 às 17:30 para 09/11 às 19:30"
-  },
-  {
-   "quando": "2026-11-09T11:04:27-03:00",
-   "programacao": 81094,
-   "embarcacao": "GAZ SYNERGY",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": "2026-11-09T17:00:00-03:00",
-   "para": "2026-11-09T18:00:00-03:00",
-   "descricao": "Praticagem: atracação no berço 142 remarcada de 09/11 às 17:00 para 09/11 às 18:00"
-  },
-  {
-   "quando": "2026-11-09T11:04:27-03:00",
-   "programacao": 81053,
-   "embarcacao": "MERSEY",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": "2026-11-09T16:30:00-03:00",
-   "para": "2026-11-09T17:30:00-03:00",
-   "descricao": "Praticagem: desatracação no berço 142 remarcada de 09/11 às 16:30 para 09/11 às 17:30"
   }
  ]
 }
