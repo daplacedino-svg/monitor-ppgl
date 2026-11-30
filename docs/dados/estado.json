@@ -1,34 +1,34 @@
 {
- "gerado_em": "2026-11-30T15:04:29-03:00",
+ "gerado_em": "2026-11-30T16:04:29-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1097,
-  "quando": "2026-11-30T15:04:28-03:00",
+  "id": 1098,
+  "quando": "2026-11-30T16:04:28-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-11-30T15:06:00-03:00",
-  "navios_portal": 237,
+  "emissao_portal": "2026-11-30T16:06:00-03:00",
+  "navios_portal": 238,
   "navios_monitorados": 9,
   "erro": null
  },
- "ultima_coleta_ok": "2026-11-30T15:04:28-03:00",
- "emissao_portal": "2026-11-30T15:06:00-03:00",
+ "ultima_coleta_ok": "2026-11-30T16:04:28-03:00",
+ "emissao_portal": "2026-11-30T16:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-11-30T15:00:00-03:00",
+  "atualizacao": "2026-11-30T16:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "saldo_total": 8047.43,
    "berco": 141,
    "imo": "9794446",
-   "dwt": 49990.0,
    "loa": 183.34,
+   "saldo_total": 8047.43,
    "programacao": 81288,
-   "duv": "0560482026",
    "marca_programacao": null,
+   "dwt": 49990.0,
+   "duv": "0560482026",
    "embarcacao": "STI JARDINS",
    "categoria": "atracado",
    "reatracacao": false,
@@ -120,7 +120,7 @@
    "primeira_vez": "2026-11-23T13:12:11-03:00",
    "manobras": [
     {
-     "quando": "2026-11-30T17:00:00-03:00",
+     "quando": "2026-11-30T18:00:00-03:00",
      "tipo": "desatracacao",
      "rotulo": "Desatracação",
      "codigo": "DF",
@@ -134,14 +134,14 @@
   },
   {
    "berco": 141,
+   "calado_saida": 9.5,
    "imo": "9865764",
-   "dwt": 49999.0,
    "loa": 183.06,
    "programacao": 81301,
    "calado_chegada": 8.5,
-   "duv": "0561182026",
    "marca_programacao": null,
-   "calado_saida": 9.5,
+   "dwt": 49999.0,
+   "duv": "0561182026",
    "embarcacao": "WITHAM",
    "categoria": "programado",
    "reatracacao": false,
@@ -192,7 +192,7 @@
    "primeira_vez": "2026-11-23T13:12:11-03:00",
    "manobras": [
     {
-     "quando": "2026-11-30T17:30:00-03:00",
+     "quando": "2026-11-30T18:30:00-03:00",
      "tipo": "atracacao",
      "rotulo": "Atracação",
      "codigo": "EA",
@@ -206,14 +206,14 @@
   },
   {
    "berco": 141,
+   "calado_saida": 9.0,
    "imo": "1019773",
-   "dwt": 50158.6,
    "loa": 182.9,
    "programacao": 81364,
    "calado_chegada": 10.0,
-   "duv": "0573102026",
    "marca_programacao": null,
-   "calado_saida": 9.0,
+   "dwt": 50158.6,
+   "duv": "0573102026",
    "embarcacao": "AEGEAN C",
    "categoria": "esperado",
    "reatracacao": false,
@@ -261,14 +261,14 @@
   },
   {
    "berco": 141,
+   "calado_saida": 7.0,
    "imo": "9828156",
-   "dwt": 49999.0,
    "loa": 183.06,
    "programacao": 81367,
    "calado_chegada": 10.0,
-   "duv": null,
    "marca_programacao": null,
-   "calado_saida": 7.0,
+   "dwt": 49999.0,
+   "duv": null,
    "embarcacao": "PS SINGAPORE",
    "categoria": "esperado",
    "reatracacao": false,
@@ -316,14 +316,14 @@
   },
   {
    "berco": 142,
+   "calado_saida": 6.0,
    "imo": "9759264",
-   "dwt": 8764.0,
    "loa": 119.95,
    "programacao": 81174,
    "calado_chegada": 7.0,
-   "duv": null,
    "marca_programacao": null,
-   "calado_saida": 6.0,
+   "dwt": 8764.0,
+   "duv": null,
    "embarcacao": "BUENA CONFIANZA",
    "categoria": "esperado",
    "reatracacao": false,
@@ -333,7 +333,7 @@
      "agencia": "LACHMANN",
      "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
      "mercadoria": "GLP",
-     "eta": "2026-11-30T07:00:00-03:00",
+     "eta": "2026-12-03T07:00:00-03:00",
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
@@ -343,7 +343,7 @@
    ],
    "chegada": null,
    "atracacao": null,
-   "eta": "2026-11-30T07:00:00-03:00",
+   "eta": "2026-12-03T07:00:00-03:00",
    "etb": null,
    "janela_inicio": null,
    "desatracacao": null,
@@ -359,7 +359,7 @@
    "realizado": null,
    "marcos": {
     "eta_inicial": "2026-11-16T07:00:00-03:00",
-    "eta": "2026-11-30T07:00:00-03:00",
+    "eta": "2026-12-03T07:00:00-03:00",
     "previsto": 7000.0,
     "unidade": "t",
     "visto_como": {
@@ -371,14 +371,14 @@
   },
   {
    "berco": 142,
+   "calado_saida": 7.0,
    "imo": "9342384",
-   "dwt": 8586.0,
    "loa": 115.0,
    "programacao": 81211,
    "calado_chegada": 7.0,
-   "duv": "0546542026",
    "marca_programacao": null,
-   "calado_saida": 7.0,
+   "dwt": 8586.0,
+   "duv": "0546542026",
    "embarcacao": "ISABELLA KOSAN",
    "categoria": "ao_largo",
    "reatracacao": false,
@@ -428,14 +428,14 @@
    "manobras": []
   },
   {
-   "saldo_total": 36525.0,
    "berco": 142,
    "imo": "1022718",
-   "dwt": 49999.0,
    "loa": 183.06,
+   "saldo_total": 36525.0,
    "programacao": 81332,
-   "duv": "0562452026",
    "marca_programacao": null,
+   "dwt": 49999.0,
+   "duv": "0562452026",
    "embarcacao": "CRISTALLINA",
    "categoria": "atracado",
    "reatracacao": false,
@@ -506,14 +506,14 @@
   },
   {
    "berco": 142,
+   "calado_saida": 9.0,
    "imo": "9697222",
-   "dwt": 44999.0,
    "loa": 183.2,
    "programacao": 81340,
    "calado_chegada": 8.0,
-   "duv": "0565292026",
    "marca_programacao": null,
-   "calado_saida": 9.0,
+   "dwt": 44999.0,
+   "duv": "0565292026",
    "embarcacao": "DART",
    "categoria": "ao_largo",
    "reatracacao": false,
@@ -583,7 +583,7 @@
    "desatracacao": "2026-11-28T14:50:00-03:00",
    "espera_h": 91.2,
    "estadia_berco_h": 145.1,
-   "ultima_vez": "2026-11-30T15:04:28-03:00"
+   "ultima_vez": "2026-11-30T16:04:28-03:00"
   },
   {
    "programacao": 81209,
@@ -1749,6 +1749,26 @@
   }
  ],
  "eventos": [
+  {
+   "quando": "2026-11-30T16:04:28-03:00",
+   "programacao": 81301,
+   "embarcacao": "WITHAM",
+   "berco": 141,
+   "tipo": "manobra",
+   "de": "2026-11-30T17:30:00-03:00",
+   "para": "2026-11-30T18:30:00-03:00",
+   "descricao": "Praticagem: atracação no berço 141 remarcada de 30/11 às 17:30 para 30/11 às 18:30"
+  },
+  {
+   "quando": "2026-11-30T16:04:28-03:00",
+   "programacao": 81288,
+   "embarcacao": "STI JARDINS",
+   "berco": 141,
+   "tipo": "manobra",
+   "de": "2026-11-30T17:00:00-03:00",
+   "para": "2026-11-30T18:00:00-03:00",
+   "descricao": "Praticagem: desatracação no berço 141 remarcada de 30/11 às 17:00 para 30/11 às 18:00"
+  },
   {
    "quando": "2026-11-30T15:04:28-03:00",
    "programacao": 81332,
@@ -3728,26 +3748,6 @@
    "de": "esperado",
    "para": "ao_largo",
    "descricao": "WINNIPEG chegou e está fundeado ao largo"
-  },
-  {
-   "quando": "2026-11-10T12:04:27-03:00",
-   "programacao": 81005,
-   "embarcacao": "CHARLINE",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": "2026-11-11T04:00:00-03:00",
-   "para": "2026-11-12T07:00:00-03:00",
-   "descricao": "Praticagem: atracação no berço 142 remarcada de 11/11 às 04:00 para 12/11 às 07:00"
-  },
-  {
-   "quando": "2026-11-10T12:04:27-03:00",
-   "programacao": 81094,
-   "embarcacao": "GAZ SYNERGY",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": null,
-   "para": "PREVISTA",
-   "descricao": "Praticagem: desatracação no berço 142 prevista para 12/11 às 07:00 (prevista)"
   }
  ]
 }
