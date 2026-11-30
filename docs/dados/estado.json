@@ -1,35 +1,35 @@
 {
- "gerado_em": "2026-11-30T14:04:29-03:00",
+ "gerado_em": "2026-11-30T15:04:29-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1096,
-  "quando": "2026-11-30T14:04:28-03:00",
+  "id": 1097,
+  "quando": "2026-11-30T15:04:28-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-11-30T14:06:00-03:00",
-  "navios_portal": 235,
+  "emissao_portal": "2026-11-30T15:06:00-03:00",
+  "navios_portal": 237,
   "navios_monitorados": 9,
   "erro": null
  },
- "ultima_coleta_ok": "2026-11-30T14:04:28-03:00",
- "emissao_portal": "2026-11-30T14:06:00-03:00",
+ "ultima_coleta_ok": "2026-11-30T15:04:28-03:00",
+ "emissao_portal": "2026-11-30T15:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-11-30T14:00:00-03:00",
+  "atualizacao": "2026-11-30T15:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "dwt": 49990.0,
-   "embarcacao": "STI JARDINS",
-   "imo": "9794446",
+   "saldo_total": 8047.43,
    "berco": 141,
-   "marca_programacao": null,
-   "duv": "0560482026",
+   "imo": "9794446",
+   "dwt": 49990.0,
    "loa": 183.34,
    "programacao": 81288,
-   "saldo_total": 8047.98,
+   "duv": "0560482026",
+   "marca_programacao": null,
+   "embarcacao": "STI JARDINS",
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -64,8 +64,8 @@
      "tons_dia": 0.0,
      "unidade": "t",
      "previsto": 6881.0,
-     "realizado": 5694.0,
-     "saldo_operador": 1186.52
+     "realizado": 5695.0,
+     "saldo_operador": 1185.97
     },
     {
      "bordo": "BB",
@@ -102,7 +102,7 @@
    "sentido": "Imp",
    "unidade": "t",
    "previsto": 46000.0,
-   "realizado": 37952.02,
+   "realizado": 37952.57,
    "marcos": {
     "eta_inicial": "2026-11-28T07:00:00-03:00",
     "eta": "2026-11-28T00:30:00-03:00",
@@ -115,7 +115,7 @@
     },
     "atracacao": "2026-11-28T07:55:00-03:00",
     "ultima_atracacao": "2026-11-28T07:55:00-03:00",
-    "realizado": 37952.02
+    "realizado": 37952.57
    },
    "primeira_vez": "2026-11-23T13:12:11-03:00",
    "manobras": [
@@ -133,16 +133,16 @@
    ]
   },
   {
-   "calado_saida": 9.5,
-   "dwt": 49999.0,
-   "embarcacao": "WITHAM",
-   "imo": "9865764",
    "berco": 141,
-   "calado_chegada": 8.5,
-   "marca_programacao": null,
-   "duv": "0561182026",
+   "imo": "9865764",
+   "dwt": 49999.0,
    "loa": 183.06,
    "programacao": 81301,
+   "calado_chegada": 8.5,
+   "duv": "0561182026",
+   "marca_programacao": null,
+   "calado_saida": 9.5,
+   "embarcacao": "WITHAM",
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -205,16 +205,16 @@
    ]
   },
   {
-   "calado_saida": 9.0,
-   "dwt": 50158.6,
-   "embarcacao": "AEGEAN C",
-   "imo": "1019773",
    "berco": 141,
-   "calado_chegada": 10.0,
-   "marca_programacao": null,
-   "duv": "0573102026",
+   "imo": "1019773",
+   "dwt": 50158.6,
    "loa": 182.9,
    "programacao": 81364,
+   "calado_chegada": 10.0,
+   "duv": "0573102026",
+   "marca_programacao": null,
+   "calado_saida": 9.0,
+   "embarcacao": "AEGEAN C",
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -260,16 +260,16 @@
    "manobras": []
   },
   {
-   "calado_saida": 7.0,
-   "dwt": 49999.0,
-   "embarcacao": "PS SINGAPORE",
-   "imo": "9828156",
    "berco": 141,
-   "calado_chegada": 10.0,
-   "marca_programacao": null,
-   "duv": null,
+   "imo": "9828156",
+   "dwt": 49999.0,
    "loa": 183.06,
    "programacao": 81367,
+   "calado_chegada": 10.0,
+   "duv": null,
+   "marca_programacao": null,
+   "calado_saida": 7.0,
+   "embarcacao": "PS SINGAPORE",
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -315,16 +315,16 @@
    "manobras": []
   },
   {
-   "calado_saida": 6.0,
-   "dwt": 8764.0,
-   "embarcacao": "BUENA CONFIANZA",
-   "imo": "9759264",
    "berco": 142,
-   "calado_chegada": 7.0,
-   "marca_programacao": null,
-   "duv": null,
+   "imo": "9759264",
+   "dwt": 8764.0,
    "loa": 119.95,
    "programacao": 81174,
+   "calado_chegada": 7.0,
+   "duv": null,
+   "marca_programacao": null,
+   "calado_saida": 6.0,
+   "embarcacao": "BUENA CONFIANZA",
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -370,16 +370,16 @@
    "manobras": []
   },
   {
-   "calado_saida": 7.0,
-   "dwt": 8586.0,
-   "embarcacao": "ISABELLA KOSAN",
-   "imo": "9342384",
    "berco": 142,
-   "calado_chegada": 7.0,
-   "marca_programacao": null,
-   "duv": "0546542026",
+   "imo": "9342384",
+   "dwt": 8586.0,
    "loa": 115.0,
    "programacao": 81211,
+   "calado_chegada": 7.0,
+   "duv": "0546542026",
+   "marca_programacao": null,
+   "calado_saida": 7.0,
+   "embarcacao": "ISABELLA KOSAN",
    "categoria": "ao_largo",
    "reatracacao": false,
    "cargas": [
@@ -428,36 +428,38 @@
    "manobras": []
   },
   {
-   "calado_saida": 8.35,
-   "dwt": 49999.0,
-   "embarcacao": "CRISTALLINA",
-   "imo": "1022718",
+   "saldo_total": 36525.0,
    "berco": 142,
-   "calado_chegada": 11.45,
-   "marca_programacao": null,
-   "duv": "0562452026",
+   "imo": "1022718",
+   "dwt": 49999.0,
    "loa": 183.06,
    "programacao": 81332,
-   "categoria": "programado",
+   "duv": "0562452026",
+   "marca_programacao": null,
+   "embarcacao": "CRISTALLINA",
+   "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
     {
-     "bordo": "QB",
+     "bordo": "BE",
      "sentido": "Imp",
      "agencia": "NORTH STAR",
      "operador": "TERIN",
      "mercadoria": "OLEOS BRUTOS DE PETROLEO",
+     "atracacao": "2026-11-30T10:40:00-03:00",
      "chegada": "2026-11-29T08:30:00-03:00",
-     "etb": null,
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
+     "tons_dia": 0.0,
+     "unidade": "t",
      "previsto": 36525.0,
-     "unidade": "t"
+     "realizado": 0.0,
+     "saldo_operador": 36525.0
     }
    ],
    "chegada": "2026-11-29T08:30:00-03:00",
-   "atracacao": null,
+   "atracacao": "2026-11-30T10:40:00-03:00",
    "eta": null,
    "etb": null,
    "janela_inicio": null,
@@ -471,7 +473,7 @@
    "sentido": "Imp",
    "unidade": "t",
    "previsto": 36525.0,
-   "realizado": null,
+   "realizado": 0.0,
    "marcos": {
     "eta_inicial": "2026-11-29T09:00:00-03:00",
     "eta": "2026-11-29T07:00:00-03:00",
@@ -479,9 +481,13 @@
     "unidade": "t",
     "visto_como": {
      "esperado": "2026-11-23T17:04:28-03:00",
-     "programado": "2026-11-28T13:00:17-03:00"
+     "programado": "2026-11-28T13:00:17-03:00",
+     "atracado": "2026-11-30T15:04:28-03:00"
     },
-    "chegada": "2026-11-29T08:30:00-03:00"
+    "chegada": "2026-11-29T08:30:00-03:00",
+    "atracacao": "2026-11-30T10:40:00-03:00",
+    "ultima_atracacao": "2026-11-30T10:40:00-03:00",
+    "realizado": 0.0
    },
    "primeira_vez": "2026-11-23T17:04:28-03:00",
    "manobras": [
@@ -499,16 +505,16 @@
    ]
   },
   {
-   "calado_saida": 9.0,
-   "dwt": 44999.0,
-   "embarcacao": "DART",
-   "imo": "9697222",
    "berco": 142,
-   "calado_chegada": 8.0,
-   "marca_programacao": null,
-   "duv": "0565292026",
+   "imo": "9697222",
+   "dwt": 44999.0,
    "loa": 183.2,
    "programacao": 81340,
+   "calado_chegada": 8.0,
+   "duv": "0565292026",
+   "marca_programacao": null,
+   "calado_saida": 9.0,
+   "embarcacao": "DART",
    "categoria": "ao_largo",
    "reatracacao": false,
    "cargas": [
@@ -577,7 +583,7 @@
    "desatracacao": "2026-11-28T14:50:00-03:00",
    "espera_h": 91.2,
    "estadia_berco_h": 145.1,
-   "ultima_vez": "2026-11-30T14:04:28-03:00"
+   "ultima_vez": "2026-11-30T15:04:28-03:00"
   },
   {
    "programacao": 81209,
@@ -1743,6 +1749,16 @@
   }
  ],
  "eventos": [
+  {
+   "quando": "2026-11-30T15:04:28-03:00",
+   "programacao": 81332,
+   "embarcacao": "CRISTALLINA",
+   "berco": 142,
+   "tipo": "status",
+   "de": "programado",
+   "para": "atracado",
+   "descricao": "CRISTALLINA atracou"
+  },
   {
    "quando": "2026-11-30T14:04:28-03:00",
    "programacao": 81301,
@@ -3732,16 +3748,6 @@
    "de": null,
    "para": "PREVISTA",
    "descricao": "Praticagem: desatracação no berço 142 prevista para 12/11 às 07:00 (prevista)"
-  },
-  {
-   "quando": "2026-11-10T12:04:27-03:00",
-   "programacao": 81171,
-   "embarcacao": "WINNIPEG",
-   "berco": 142,
-   "tipo": "berco",
-   "de": "141",
-   "para": "142",
-   "descricao": "WINNIPEG mudou do berço 141 para o 142"
   }
  ]
 }
