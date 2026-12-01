@@ -1,35 +1,35 @@
 {
- "gerado_em": "2026-12-01T06:04:28-03:00",
+ "gerado_em": "2026-12-01T07:04:28-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1111,
-  "quando": "2026-12-01T06:04:27-03:00",
+  "id": 1112,
+  "quando": "2026-12-01T07:04:27-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-01T06:06:00-03:00",
+  "emissao_portal": "2026-12-01T07:06:00-03:00",
   "navios_portal": 240,
   "navios_monitorados": 9,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-01T06:04:27-03:00",
- "emissao_portal": "2026-12-01T06:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-01T07:04:27-03:00",
+ "emissao_portal": "2026-12-01T07:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-01T06:00:00-03:00",
+  "atualizacao": "2026-12-01T07:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "duv": "0561182026",
-   "imo": "9865764",
-   "embarcacao": "WITHAM",
-   "berco": 141,
-   "programacao": 81301,
-   "marca_programacao": null,
    "dwt": 49999.0,
    "saldo_total": 28000.0,
+   "duv": "0561182026",
    "loa": 183.06,
+   "marca_programacao": null,
+   "embarcacao": "WITHAM",
+   "programacao": 81301,
+   "berco": 141,
+   "imo": "9865764",
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -41,9 +41,9 @@
      "mercadoria": "FUEL-OIL (OLEO COMBUSTIVEL)",
      "atracacao": "2026-11-30T21:30:00-03:00",
      "chegada": "2026-11-27T17:48:00-03:00",
-     "janela_inicio": null,
-     "janela_fim": null,
-     "prancha": null,
+     "janela_inicio": "2026-11-30T21:30:00-03:00",
+     "janela_fim": "2026-12-02T22:23:00-03:00",
+     "prancha": 15000.0,
      "tons_dia": 0.0,
      "unidade": "t",
      "previsto": 28000.0,
@@ -55,9 +55,9 @@
    "atracacao": "2026-11-30T21:30:00-03:00",
    "eta": null,
    "etb": null,
-   "janela_inicio": null,
+   "janela_inicio": "2026-11-30T21:30:00-03:00",
    "desatracacao": null,
-   "janela_fim": null,
+   "janela_fim": "2026-12-02T22:23:00-03:00",
    "mercadoria": "FUEL-OIL (OLEO COMBUSTIVEL)",
    "operadores": [
     "PETROBRAS TRANSPORTE S.A - TRANSPETRO"
@@ -99,16 +99,16 @@
    ]
   },
   {
-   "duv": "0573102026",
-   "imo": "1019773",
-   "embarcacao": "AEGEAN C",
-   "berco": 141,
-   "programacao": 81364,
-   "calado_saida": 9.0,
-   "calado_chegada": 10.0,
-   "marca_programacao": null,
    "dwt": 50158.6,
+   "calado_saida": 9.0,
+   "duv": "0573102026",
    "loa": 182.9,
+   "marca_programacao": null,
+   "embarcacao": "AEGEAN C",
+   "programacao": 81364,
+   "berco": 141,
+   "calado_chegada": 10.0,
+   "imo": "1019773",
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -154,16 +154,16 @@
    "manobras": []
   },
   {
-   "duv": null,
-   "imo": "9828156",
-   "embarcacao": "PS SINGAPORE",
-   "berco": 141,
-   "programacao": 81367,
-   "calado_saida": 7.0,
-   "calado_chegada": 10.0,
-   "marca_programacao": null,
    "dwt": 49999.0,
+   "calado_saida": 7.0,
+   "duv": null,
    "loa": 183.06,
+   "marca_programacao": null,
+   "embarcacao": "PS SINGAPORE",
+   "programacao": 81367,
+   "berco": 141,
+   "calado_chegada": 10.0,
+   "imo": "9828156",
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -209,16 +209,16 @@
    "manobras": []
   },
   {
-   "duv": null,
-   "imo": "9759264",
-   "embarcacao": "BUENA CONFIANZA",
-   "berco": 142,
-   "programacao": 81174,
-   "calado_saida": 6.0,
-   "calado_chegada": 7.0,
-   "marca_programacao": null,
    "dwt": 8764.0,
+   "calado_saida": 6.0,
+   "duv": null,
    "loa": 119.95,
+   "marca_programacao": null,
+   "embarcacao": "BUENA CONFIANZA",
+   "programacao": 81174,
+   "berco": 142,
+   "calado_chegada": 7.0,
+   "imo": "9759264",
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -264,16 +264,16 @@
    "manobras": []
   },
   {
-   "duv": "0546542026",
-   "imo": "9342384",
-   "embarcacao": "ISABELLA KOSAN",
-   "berco": 142,
-   "programacao": 81211,
-   "calado_saida": 7.0,
-   "calado_chegada": 7.0,
-   "marca_programacao": null,
    "dwt": 8586.0,
+   "calado_saida": 7.0,
+   "duv": "0546542026",
    "loa": 115.0,
+   "marca_programacao": null,
+   "embarcacao": "ISABELLA KOSAN",
+   "programacao": 81211,
+   "berco": 142,
+   "calado_chegada": 7.0,
+   "imo": "9342384",
    "categoria": "ao_largo",
    "reatracacao": false,
    "cargas": [
@@ -322,15 +322,15 @@
    "manobras": []
   },
   {
-   "duv": "0562452026",
-   "imo": "1022718",
-   "embarcacao": "CRISTALLINA",
-   "berco": 142,
-   "programacao": 81332,
-   "marca_programacao": null,
    "dwt": 49999.0,
    "saldo_total": 33416.32,
+   "duv": "0562452026",
    "loa": 183.06,
+   "marca_programacao": null,
+   "embarcacao": "CRISTALLINA",
+   "programacao": 81332,
+   "berco": 142,
+   "imo": "1022718",
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -399,16 +399,16 @@
    ]
   },
   {
-   "duv": "0565292026",
-   "imo": "9697222",
-   "embarcacao": "DART",
-   "berco": 142,
-   "programacao": 81340,
-   "calado_saida": 9.0,
-   "calado_chegada": 8.0,
-   "marca_programacao": null,
    "dwt": 44999.0,
+   "calado_saida": 9.0,
+   "duv": "0565292026",
    "loa": 183.2,
+   "marca_programacao": null,
+   "embarcacao": "DART",
+   "programacao": 81340,
+   "berco": 142,
+   "calado_chegada": 8.0,
+   "imo": "9697222",
    "categoria": "ao_largo",
    "reatracacao": false,
    "cargas": [
@@ -477,7 +477,7 @@
    "desatracacao": "2026-11-28T14:50:00-03:00",
    "espera_h": 91.2,
    "estadia_berco_h": 145.1,
-   "ultima_vez": "2026-12-01T06:04:27-03:00"
+   "ultima_vez": "2026-12-01T07:04:27-03:00"
   },
   {
    "programacao": 81288,
@@ -500,7 +500,7 @@
    "desatracacao": "2026-11-30T18:10:00-03:00",
    "espera_h": null,
    "estadia_berco_h": 58.2,
-   "ultima_vez": "2026-12-01T06:04:27-03:00"
+   "ultima_vez": "2026-12-01T07:04:27-03:00"
   },
   {
    "programacao": 81209,
