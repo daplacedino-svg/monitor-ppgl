@@ -1,35 +1,35 @@
 {
- "gerado_em": "2026-12-01T13:04:29-03:00",
+ "gerado_em": "2026-12-01T14:04:29-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1118,
-  "quando": "2026-12-01T13:04:28-03:00",
+  "id": 1119,
+  "quando": "2026-12-01T14:04:28-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-01T13:06:00-03:00",
-  "navios_portal": 239,
+  "emissao_portal": "2026-12-01T14:06:00-03:00",
+  "navios_portal": 238,
   "navios_monitorados": 10,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-01T13:04:28-03:00",
- "emissao_portal": "2026-12-01T13:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-01T14:04:28-03:00",
+ "emissao_portal": "2026-12-01T14:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-01T13:00:00-03:00",
+  "atualizacao": "2026-12-01T14:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "saldo_total": 28000.0,
-   "programacao": 81301,
    "berco": 141,
-   "duv": "0561182026",
+   "saldo_total": 28000.0,
+   "marca_programacao": null,
+   "programacao": 81301,
    "imo": "9865764",
    "dwt": 49999.0,
    "embarcacao": "WITHAM",
+   "duv": "0561182026",
    "loa": 183.06,
-   "marca_programacao": null,
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -99,15 +99,15 @@
    ]
   },
   {
-   "programacao": 81364,
    "berco": 141,
-   "duv": "0573102026",
+   "marca_programacao": null,
    "calado_saida": 9.0,
+   "programacao": 81364,
    "imo": "1019773",
    "dwt": 50158.6,
    "embarcacao": "AEGEAN C",
+   "duv": "0573102026",
    "loa": 182.9,
-   "marca_programacao": null,
    "calado_chegada": 10.0,
    "categoria": "ao_largo",
    "reatracacao": false,
@@ -157,15 +157,15 @@
    "manobras": []
   },
   {
-   "programacao": 81367,
    "berco": 141,
-   "duv": null,
+   "marca_programacao": null,
    "calado_saida": 7.0,
+   "programacao": 81367,
    "imo": "9828156",
    "dwt": 49999.0,
    "embarcacao": "PS SINGAPORE",
+   "duv": null,
    "loa": 183.06,
-   "marca_programacao": null,
    "calado_chegada": 10.0,
    "categoria": "esperado",
    "reatracacao": false,
@@ -212,15 +212,15 @@
    "manobras": []
   },
   {
-   "programacao": 81386,
    "berco": 141,
-   "duv": null,
+   "marca_programacao": null,
    "calado_saida": 8.0,
+   "programacao": 81386,
    "imo": "9829409",
    "dwt": 49999.0,
    "embarcacao": "ARCTOS",
+   "duv": null,
    "loa": 183.04,
-   "marca_programacao": null,
    "calado_chegada": 10.0,
    "categoria": "esperado",
    "reatracacao": false,
@@ -267,15 +267,15 @@
    "manobras": []
   },
   {
-   "programacao": 81174,
    "berco": 142,
-   "duv": null,
+   "marca_programacao": null,
    "calado_saida": 6.0,
+   "programacao": 81174,
    "imo": "9759264",
    "dwt": 8764.0,
    "embarcacao": "BUENA CONFIANZA",
+   "duv": null,
    "loa": 119.95,
-   "marca_programacao": null,
    "calado_chegada": 7.0,
    "categoria": "esperado",
    "reatracacao": false,
@@ -322,15 +322,15 @@
    "manobras": []
   },
   {
-   "programacao": 81211,
    "berco": 142,
-   "duv": "0546542026",
+   "marca_programacao": null,
    "calado_saida": 7.0,
+   "programacao": 81211,
    "imo": "9342384",
    "dwt": 8586.0,
    "embarcacao": "ISABELLA KOSAN",
+   "duv": "0546542026",
    "loa": 115.0,
-   "marca_programacao": null,
    "calado_chegada": 7.0,
    "categoria": "ao_largo",
    "reatracacao": false,
@@ -380,15 +380,15 @@
    "manobras": []
   },
   {
-   "saldo_total": 28567.35,
-   "programacao": 81332,
    "berco": 142,
-   "duv": "0562452026",
+   "saldo_total": 23869.18,
+   "marca_programacao": null,
+   "programacao": 81332,
    "imo": "1022718",
    "dwt": 49999.0,
    "embarcacao": "CRISTALLINA",
+   "duv": "0562452026",
    "loa": 183.06,
-   "marca_programacao": null,
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -406,8 +406,8 @@
      "tons_dia": 7958.0,
      "unidade": "t",
      "previsto": 36525.0,
-     "realizado": 7958.0,
-     "saldo_operador": 28567.35
+     "realizado": 12656.0,
+     "saldo_operador": 23869.18
     }
    ],
    "chegada": "2026-11-29T08:30:00-03:00",
@@ -425,7 +425,7 @@
    "sentido": "Imp",
    "unidade": "t",
    "previsto": 36525.0,
-   "realizado": 7957.65,
+   "realizado": 12655.82,
    "marcos": {
     "eta_inicial": "2026-11-29T09:00:00-03:00",
     "eta": "2026-11-29T07:00:00-03:00",
@@ -439,7 +439,7 @@
     "chegada": "2026-11-29T08:30:00-03:00",
     "atracacao": "2026-11-30T10:40:00-03:00",
     "ultima_atracacao": "2026-11-30T10:40:00-03:00",
-    "realizado": 7957.65
+    "realizado": 12655.82
    },
    "primeira_vez": "2026-11-23T17:04:28-03:00",
    "manobras": [
@@ -457,15 +457,15 @@
    ]
   },
   {
-   "programacao": 81340,
    "berco": 142,
-   "duv": "0565292026",
+   "marca_programacao": null,
    "calado_saida": 9.0,
+   "programacao": 81340,
    "imo": "9697222",
    "dwt": 44999.0,
    "embarcacao": "DART",
+   "duv": "0565292026",
    "loa": 183.2,
-   "marca_programacao": null,
    "calado_chegada": 8.0,
    "categoria": "ao_largo",
    "reatracacao": false,
@@ -535,7 +535,7 @@
    "desatracacao": "2026-11-28T14:50:00-03:00",
    "espera_h": 91.2,
    "estadia_berco_h": 145.1,
-   "ultima_vez": "2026-12-01T13:04:28-03:00"
+   "ultima_vez": "2026-12-01T14:04:28-03:00"
   },
   {
    "programacao": 81288,
@@ -558,7 +558,7 @@
    "desatracacao": "2026-11-30T18:10:00-03:00",
    "espera_h": 3.4,
    "estadia_berco_h": 58.2,
-   "ultima_vez": "2026-12-01T13:04:28-03:00"
+   "ultima_vez": "2026-12-01T14:04:28-03:00"
   },
   {
    "programacao": 81209,
