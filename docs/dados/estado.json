@@ -1,35 +1,35 @@
 {
- "gerado_em": "2026-12-02T16:04:29-03:00",
+ "gerado_em": "2026-12-02T17:04:28-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1145,
-  "quando": "2026-12-02T16:04:27-03:00",
+  "id": 1146,
+  "quando": "2026-12-02T17:04:27-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-02T16:06:00-03:00",
-  "navios_portal": 237,
+  "emissao_portal": "2026-12-02T17:06:00-03:00",
+  "navios_portal": 238,
   "navios_monitorados": 10,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-02T16:04:27-03:00",
- "emissao_portal": "2026-12-02T16:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-02T17:04:27-03:00",
+ "emissao_portal": "2026-12-02T17:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-02T16:00:00-03:00",
+  "atualizacao": "2026-12-02T17:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
+   "calado_saida": 9.0,
+   "dwt": 50158.6,
+   "marca_programacao": null,
+   "embarcacao": "AEGEAN C",
+   "berco": 141,
    "calado_chegada": 10.0,
    "duv": "0573102026",
-   "calado_saida": 9.0,
-   "berco": 141,
-   "embarcacao": "AEGEAN C",
-   "dwt": 50158.6,
-   "loa": 182.9,
    "imo": "1019773",
-   "marca_programacao": null,
+   "loa": 182.9,
    "programacao": 81364,
    "categoria": "programado",
    "reatracacao": false,
@@ -89,19 +89,30 @@
      "local": "P2EXT BB",
      "situacao": "EM ANDAMENTO",
      "casou_por": "imo"
+    },
+    {
+     "quando": "2026-12-03T15:00:00-03:00",
+     "tipo": "desatracacao",
+     "rotulo": "Desatracação",
+     "codigo": "DS",
+     "berco": 141,
+     "bordo": "BB",
+     "local": "P2EXT BB",
+     "situacao": "PREVISTA",
+     "casou_por": "imo"
     }
    ]
   },
   {
+   "calado_saida": 7.0,
+   "dwt": 49999.0,
+   "marca_programacao": null,
+   "embarcacao": "PS SINGAPORE",
+   "berco": 141,
    "calado_chegada": 10.0,
    "duv": "0576862026",
-   "calado_saida": 7.0,
-   "berco": 141,
-   "embarcacao": "PS SINGAPORE",
-   "dwt": 49999.0,
-   "loa": 183.06,
    "imo": "9828156",
-   "marca_programacao": null,
+   "loa": 183.06,
    "programacao": 81367,
    "categoria": "esperado",
    "reatracacao": false,
@@ -148,15 +159,15 @@
    "manobras": []
   },
   {
+   "calado_saida": 8.0,
+   "dwt": 49999.0,
+   "marca_programacao": null,
+   "embarcacao": "ARCTOS",
+   "berco": 141,
    "calado_chegada": 10.0,
    "duv": null,
-   "calado_saida": 8.0,
-   "berco": 141,
-   "embarcacao": "ARCTOS",
-   "dwt": 49999.0,
-   "loa": 183.04,
    "imo": "9829409",
-   "marca_programacao": null,
+   "loa": 183.04,
    "programacao": 81386,
    "categoria": "esperado",
    "reatracacao": false,
@@ -203,15 +214,15 @@
    "manobras": []
   },
   {
+   "calado_saida": 6.0,
+   "dwt": 8764.0,
+   "marca_programacao": null,
+   "embarcacao": "BUENA CONFIANZA",
+   "berco": 142,
    "calado_chegada": 7.0,
    "duv": null,
-   "calado_saida": 6.0,
-   "berco": 142,
-   "embarcacao": "BUENA CONFIANZA",
-   "dwt": 8764.0,
-   "loa": 119.95,
    "imo": "9759264",
-   "marca_programacao": null,
+   "loa": 119.95,
    "programacao": 81174,
    "categoria": "esperado",
    "reatracacao": false,
@@ -258,15 +269,15 @@
    "manobras": []
   },
   {
+   "calado_saida": 7.0,
+   "dwt": 8586.0,
+   "marca_programacao": null,
+   "embarcacao": "ISABELLA KOSAN",
+   "berco": 142,
    "calado_chegada": 7.0,
    "duv": "0546542026",
-   "calado_saida": 7.0,
-   "berco": 142,
-   "embarcacao": "ISABELLA KOSAN",
-   "dwt": 8586.0,
-   "loa": 115.0,
    "imo": "9342384",
-   "marca_programacao": null,
+   "loa": 115.0,
    "programacao": 81211,
    "categoria": "ao_largo",
    "reatracacao": false,
@@ -328,15 +339,15 @@
    ]
   },
   {
-   "saldo_total": 5624.0,
-   "duv": "0562452026",
-   "berco": 142,
-   "embarcacao": "CRISTALLINA",
    "dwt": 49999.0,
-   "loa": 183.06,
-   "imo": "1022718",
    "marca_programacao": null,
+   "embarcacao": "CRISTALLINA",
+   "berco": 142,
+   "duv": "0562452026",
+   "imo": "1022718",
+   "loa": 183.06,
    "programacao": 81332,
+   "saldo_total": 5624.0,
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -405,15 +416,15 @@
    ]
   },
   {
+   "calado_saida": 9.0,
+   "dwt": 44999.0,
+   "marca_programacao": null,
+   "embarcacao": "DART",
+   "berco": 142,
    "calado_chegada": 8.0,
    "duv": "0565292026",
-   "calado_saida": 9.0,
-   "berco": 142,
-   "embarcacao": "DART",
-   "dwt": 44999.0,
-   "loa": 183.2,
    "imo": "9697222",
-   "marca_programacao": null,
+   "loa": 183.2,
    "programacao": 81340,
    "categoria": "ao_largo",
    "reatracacao": false,
@@ -460,18 +471,30 @@
     "chegada": "2026-11-29T23:00:00-03:00"
    },
    "primeira_vez": "2026-11-24T18:04:27-03:00",
-   "manobras": []
+   "manobras": [
+    {
+     "quando": "2026-12-09T06:30:00-03:00",
+     "tipo": "atracacao",
+     "rotulo": "Atracação",
+     "codigo": "AT",
+     "berco": 142,
+     "bordo": "BE",
+     "local": "P2INT BE",
+     "situacao": "PREVISTA",
+     "casou_por": "imo"
+    }
+   ]
   },
   {
+   "calado_saida": 9.0,
+   "dwt": 51544.0,
+   "marca_programacao": null,
+   "embarcacao": "MAERSK MALAGA",
+   "berco": 142,
    "calado_chegada": 10.0,
    "duv": "0577932026",
-   "calado_saida": 9.0,
-   "berco": 142,
-   "embarcacao": "MAERSK MALAGA",
-   "dwt": 51544.0,
-   "loa": 183.31,
    "imo": "9447768",
-   "marca_programacao": null,
+   "loa": 183.31,
    "programacao": 81399,
    "categoria": "esperado",
    "reatracacao": false,
@@ -540,7 +563,7 @@
    "desatracacao": "2026-11-30T18:10:00-03:00",
    "espera_h": 3.4,
    "estadia_berco_h": 58.2,
-   "ultima_vez": "2026-12-02T16:04:27-03:00"
+   "ultima_vez": "2026-12-02T17:04:27-03:00"
   },
   {
    "programacao": 81301,
@@ -561,7 +584,7 @@
    "desatracacao": "2026-12-02T12:55:00-03:00",
    "espera_h": 75.7,
    "estadia_berco_h": 39.4,
-   "ultima_vez": "2026-12-02T16:04:27-03:00"
+   "ultima_vez": "2026-12-02T17:04:27-03:00"
   },
   {
    "programacao": 81214,
@@ -1748,6 +1771,26 @@
   }
  ],
  "eventos": [
+  {
+   "quando": "2026-12-02T17:04:27-03:00",
+   "programacao": 81340,
+   "embarcacao": "DART",
+   "berco": 142,
+   "tipo": "manobra",
+   "de": null,
+   "para": "PREVISTA",
+   "descricao": "Praticagem: atracação no berço 142 prevista para 09/12 às 06:30 (prevista)"
+  },
+  {
+   "quando": "2026-12-02T17:04:27-03:00",
+   "programacao": 81364,
+   "embarcacao": "AEGEAN C",
+   "berco": 141,
+   "tipo": "manobra",
+   "de": null,
+   "para": "PREVISTA",
+   "descricao": "Praticagem: desatracação no berço 141 prevista para 03/12 às 15:00 (prevista)"
+  },
   {
    "quando": "2026-12-02T16:04:27-03:00",
    "programacao": 81211,
@@ -3727,26 +3770,6 @@
    "de": "2026-11-13T14:30:00-03:00",
    "para": "2026-11-13T20:00:00-03:00",
    "descricao": "Praticagem: desatracação no berço 142 remarcada de 13/11 às 14:30 para 13/11 às 20:00"
-  },
-  {
-   "quando": "2026-11-13T09:04:29-03:00",
-   "programacao": 81089,
-   "embarcacao": "PACIFIC ZIRCON",
-   "berco": 141,
-   "tipo": "manobra",
-   "de": "2026-11-13T17:00:00-03:00",
-   "para": "2026-11-14T15:00:00-03:00",
-   "descricao": "Praticagem: desatracação no berço 141 remarcada de 13/11 às 17:00 para 14/11 às 15:00"
-  },
-  {
-   "quando": "2026-11-13T07:44:50-03:00",
-   "programacao": 81005,
-   "embarcacao": "CHARLINE",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": "PREVISTA",
-   "para": "A CONFIRMAR",
-   "descricao": "Praticagem: desatracação no berço 142 de 13/11 às 14:30 agora está a confirmar"
   }
  ]
 }
