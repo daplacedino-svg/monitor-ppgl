@@ -1,35 +1,35 @@
 {
- "gerado_em": "2026-12-03T14:04:28-03:00",
+ "gerado_em": "2026-12-03T15:04:28-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1160,
-  "quando": "2026-12-03T14:04:27-03:00",
+  "id": 1161,
+  "quando": "2026-12-03T15:04:28-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-03T14:06:00-03:00",
-  "navios_portal": 237,
-  "navios_monitorados": 10,
+  "emissao_portal": "2026-12-03T15:06:00-03:00",
+  "navios_portal": 238,
+  "navios_monitorados": 11,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-03T14:04:27-03:00",
- "emissao_portal": "2026-12-03T14:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-03T15:04:28-03:00",
+ "emissao_portal": "2026-12-03T15:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-03T14:00:00-03:00",
+  "atualizacao": "2026-12-03T15:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "imo": "1019773",
-   "duv": "0573102026",
-   "marca_programacao": null,
-   "saldo_total": 8400.0,
-   "dwt": 50158.6,
-   "berco": 141,
-   "programacao": 81364,
    "embarcacao": "AEGEAN C",
+   "marca_programacao": null,
    "loa": 182.9,
+   "berco": 141,
+   "imo": "1019773",
+   "programacao": 81364,
+   "dwt": 50158.6,
+   "saldo_total": 8400.0,
+   "duv": "0573102026",
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -99,16 +99,16 @@
    ]
   },
   {
-   "imo": "9828156",
-   "calado_chegada": 10.0,
-   "duv": "0576862026",
-   "calado_saida": 7.0,
-   "marca_programacao": null,
-   "dwt": 49999.0,
-   "berco": 141,
-   "programacao": 81367,
    "embarcacao": "PS SINGAPORE",
+   "calado_chegada": 10.0,
+   "marca_programacao": null,
    "loa": 183.06,
+   "calado_saida": 7.0,
+   "berco": 141,
+   "imo": "9828156",
+   "programacao": 81367,
+   "dwt": 49999.0,
+   "duv": "0576862026",
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -180,16 +180,16 @@
    "manobras": []
   },
   {
-   "imo": "9829409",
-   "calado_chegada": 10.0,
-   "duv": null,
-   "calado_saida": 8.0,
-   "marca_programacao": null,
-   "dwt": 49999.0,
-   "berco": 141,
-   "programacao": 81386,
    "embarcacao": "ARCTOS",
+   "calado_chegada": 10.0,
+   "marca_programacao": null,
    "loa": 183.04,
+   "calado_saida": 8.0,
+   "berco": 141,
+   "imo": "9829409",
+   "programacao": 81386,
+   "dwt": 49999.0,
+   "duv": null,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -235,16 +235,16 @@
    "manobras": []
   },
   {
-   "imo": "9759264",
-   "calado_chegada": 7.0,
-   "duv": null,
-   "calado_saida": 6.0,
-   "marca_programacao": null,
-   "dwt": 8764.0,
-   "berco": 142,
-   "programacao": 81174,
    "embarcacao": "BUENA CONFIANZA",
+   "calado_chegada": 7.0,
+   "marca_programacao": null,
    "loa": 119.95,
+   "calado_saida": 6.0,
+   "berco": 142,
+   "imo": "9759264",
+   "programacao": 81174,
+   "dwt": 8764.0,
+   "duv": null,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -290,15 +290,15 @@
    "manobras": []
   },
   {
-   "imo": "9342384",
-   "duv": "0546542026",
-   "marca_programacao": null,
-   "saldo_total": 5000.0,
-   "dwt": 8586.0,
-   "berco": 142,
-   "programacao": 81211,
    "embarcacao": "ISABELLA KOSAN",
+   "marca_programacao": null,
    "loa": 115.0,
+   "berco": 142,
+   "imo": "9342384",
+   "programacao": 81211,
+   "dwt": 8586.0,
+   "saldo_total": 5000.0,
+   "duv": "0546542026",
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -353,31 +353,19 @@
     "realizado": 0.0
    },
    "primeira_vez": "2026-11-11T17:04:27-03:00",
-   "manobras": [
-    {
-     "quando": "2026-12-04T13:30:00-03:00",
-     "tipo": "desatracacao",
-     "rotulo": "Desatracação",
-     "codigo": "DS",
-     "berco": 142,
-     "bordo": "BE",
-     "local": "P2INT BE",
-     "situacao": "PREVISTA",
-     "casou_por": "imo"
-    }
-   ]
+   "manobras": []
   },
   {
-   "imo": "9697222",
-   "calado_chegada": 8.0,
-   "duv": "0565292026",
-   "calado_saida": 9.0,
-   "marca_programacao": null,
-   "dwt": 44999.0,
-   "berco": 142,
-   "programacao": 81340,
    "embarcacao": "DART",
+   "calado_chegada": 8.0,
+   "marca_programacao": null,
    "loa": 183.2,
+   "calado_saida": 9.0,
+   "berco": 142,
+   "imo": "9697222",
+   "programacao": 81340,
+   "dwt": 44999.0,
+   "duv": "0565292026",
    "categoria": "ao_largo",
    "reatracacao": false,
    "cargas": [
@@ -438,16 +426,16 @@
    ]
   },
   {
-   "imo": "9447768",
-   "calado_chegada": 10.0,
-   "duv": "0577932026",
-   "calado_saida": 9.0,
-   "marca_programacao": null,
-   "dwt": 51544.0,
-   "berco": 142,
-   "programacao": 81399,
    "embarcacao": "MAERSK MALAGA",
+   "calado_chegada": 10.0,
+   "marca_programacao": null,
    "loa": 183.31,
+   "calado_saida": 9.0,
+   "berco": 142,
+   "imo": "9447768",
+   "programacao": 81399,
+   "dwt": 51544.0,
+   "duv": "0577932026",
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -491,6 +479,73 @@
    },
    "primeira_vez": "2026-12-02T16:04:27-03:00",
    "manobras": []
+  },
+  {
+   "embarcacao": "ISABELLA KOSAN",
+   "calado_chegada": 8.0,
+   "marca_programacao": null,
+   "loa": 115.0,
+   "calado_saida": 7.0,
+   "berco": 142,
+   "imo": "9342384",
+   "programacao": 81404,
+   "dwt": 8586.0,
+   "duv": null,
+   "categoria": "esperado",
+   "reatracacao": false,
+   "cargas": [
+    {
+     "sentido": "Imp",
+     "agencia": "LACHMANN",
+     "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
+     "mercadoria": "GLP",
+     "eta": "2026-12-10T07:00:00-03:00",
+     "janela_inicio": null,
+     "janela_fim": null,
+     "prancha": null,
+     "previsto": 6000.0,
+     "unidade": "t"
+    }
+   ],
+   "chegada": null,
+   "atracacao": null,
+   "eta": "2026-12-10T07:00:00-03:00",
+   "etb": null,
+   "janela_inicio": null,
+   "desatracacao": null,
+   "janela_fim": null,
+   "mercadoria": "GLP",
+   "operadores": [
+    "PETROBRAS TRANSPORTE S.A - TRANSPETRO"
+   ],
+   "agencia": "LACHMANN",
+   "sentido": "Imp",
+   "unidade": "t",
+   "previsto": 6000.0,
+   "realizado": null,
+   "marcos": {
+    "eta_inicial": "2026-12-10T07:00:00-03:00",
+    "eta": "2026-12-10T07:00:00-03:00",
+    "previsto": 6000.0,
+    "unidade": "t",
+    "visto_como": {
+     "esperado": "2026-12-03T15:04:28-03:00"
+    }
+   },
+   "primeira_vez": "2026-12-03T15:04:28-03:00",
+   "manobras": [
+    {
+     "quando": "2026-12-04T13:30:00-03:00",
+     "tipo": "desatracacao",
+     "rotulo": "Desatracação",
+     "codigo": "DS",
+     "berco": 142,
+     "bordo": "BE",
+     "local": "P2INT BE",
+     "situacao": "PREVISTA",
+     "casou_por": "imo"
+    }
+   ]
   }
  ],
  "historico": [
@@ -515,7 +570,7 @@
    "desatracacao": "2026-11-30T18:10:00-03:00",
    "espera_h": 3.4,
    "estadia_berco_h": 58.2,
-   "ultima_vez": "2026-12-03T14:04:27-03:00"
+   "ultima_vez": "2026-12-03T15:04:28-03:00"
   },
   {
    "programacao": 81301,
@@ -536,7 +591,7 @@
    "desatracacao": "2026-12-02T12:55:00-03:00",
    "espera_h": 75.7,
    "estadia_berco_h": 39.4,
-   "ultima_vez": "2026-12-03T14:04:27-03:00"
+   "ultima_vez": "2026-12-03T15:04:28-03:00"
   },
   {
    "programacao": 81332,
@@ -557,7 +612,7 @@
    "desatracacao": "2026-12-03T02:43:00-03:00",
    "espera_h": 26.2,
    "estadia_berco_h": 64.0,
-   "ultima_vez": "2026-12-03T14:04:27-03:00"
+   "ultima_vez": "2026-12-03T15:04:28-03:00"
   },
   {
    "programacao": 81214,
@@ -1744,6 +1799,16 @@
   }
  ],
  "eventos": [
+  {
+   "quando": "2026-12-03T15:04:28-03:00",
+   "programacao": 81404,
+   "embarcacao": "ISABELLA KOSAN",
+   "berco": 142,
+   "tipo": "novo",
+   "de": null,
+   "para": "esperado",
+   "descricao": "ISABELLA KOSAN entrou no line-up do berço 142 (Esperado)"
+  },
   {
    "quando": "2026-12-03T14:04:27-03:00",
    "programacao": 81211,
@@ -3733,16 +3798,6 @@
    "de": "2026-11-17T05:00:00-03:00",
    "para": "2026-11-17T06:00:00-03:00",
    "descricao": "Praticagem: desatracação no berço 141 remarcada de 17/11 às 05:00 para 17/11 às 06:00"
-  },
-  {
-   "quando": "2026-11-16T17:04:27-03:00",
-   "programacao": 81239,
-   "embarcacao": "STENA CONQUEST",
-   "berco": 141,
-   "tipo": "novo",
-   "de": null,
-   "para": "esperado",
-   "descricao": "STENA CONQUEST entrou no line-up do berço 141 (Esperado)"
   }
  ]
 }
