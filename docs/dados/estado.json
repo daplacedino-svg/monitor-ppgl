@@ -1,35 +1,35 @@
 {
- "gerado_em": "2026-12-03T16:04:30-03:00",
+ "gerado_em": "2026-12-03T17:04:28-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1162,
-  "quando": "2026-12-03T16:04:29-03:00",
+  "id": 1163,
+  "quando": "2026-12-03T17:04:27-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-03T16:06:00-03:00",
-  "navios_portal": 244,
+  "emissao_portal": "2026-12-03T17:06:00-03:00",
+  "navios_portal": 248,
   "navios_monitorados": 11,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-03T16:04:29-03:00",
- "emissao_portal": "2026-12-03T16:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-03T17:04:27-03:00",
+ "emissao_portal": "2026-12-03T17:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-03T16:00:00-03:00",
+  "atualizacao": "2026-12-03T17:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
    "berco": 141,
-   "programacao": 81364,
-   "dwt": 50158.6,
-   "duv": "0573102026",
-   "loa": 182.9,
-   "embarcacao": "AEGEAN C",
-   "saldo_total": 8400.0,
-   "marca_programacao": null,
    "imo": "1019773",
+   "programacao": 81364,
+   "embarcacao": "AEGEAN C",
+   "marca_programacao": null,
+   "loa": 182.9,
+   "saldo_total": 8400.0,
+   "duv": "0573102026",
+   "dwt": 50158.6,
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -86,14 +86,14 @@
    "primeira_vez": "2026-11-27T17:04:28-03:00",
    "manobras": [
     {
-     "quando": "2026-12-03T16:00:00-03:00",
+     "quando": "2026-12-03T16:04:00-03:00",
      "tipo": "desatracacao",
      "rotulo": "Desatracação",
      "codigo": "DS",
      "berco": 141,
      "bordo": "BB",
      "local": "P2EXT BB",
-     "situacao": "CONFIRMADA",
+     "situacao": "EM ANDAMENTO",
      "casou_por": "imo"
     }
    ]
@@ -101,14 +101,14 @@
   {
    "berco": 141,
    "calado_chegada": 10.0,
-   "programacao": 81367,
-   "dwt": 49999.0,
-   "duv": "0576862026",
-   "loa": 183.06,
-   "embarcacao": "PS SINGAPORE",
-   "calado_saida": 7.0,
-   "marca_programacao": null,
    "imo": "9828156",
+   "programacao": 81367,
+   "embarcacao": "PS SINGAPORE",
+   "marca_programacao": null,
+   "calado_saida": 7.0,
+   "loa": 183.06,
+   "duv": "0576862026",
+   "dwt": 49999.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -116,12 +116,12 @@
      "sentido": "Imp",
      "agencia": "WILSON SONS",
      "operador": "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA",
-     "mercadoria": "GASOLINAS",
+     "mercadoria": "OUTRAS GASOLINAS, EXCETO PARA",
      "eta": "2026-12-05T12:00:00-03:00",
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
-     "previsto": 9778.0,
+     "previsto": 6000.0,
      "unidade": "t"
     },
     {
@@ -133,7 +133,7 @@
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
-     "previsto": 1279.0,
+     "previsto": 1500.0,
      "unidade": "t"
     },
     {
@@ -145,7 +145,7 @@
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
-     "previsto": 4165.0,
+     "previsto": 10000.0,
      "unidade": "t"
     }
    ],
@@ -156,7 +156,7 @@
    "janela_inicio": null,
    "desatracacao": null,
    "janela_fim": null,
-   "mercadoria": "GASOLINAS + OLEO DIESEL",
+   "mercadoria": "OUTRAS GASOLINAS, EXCETO PARA + OLEO DIESEL",
    "operadores": [
     "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA",
     "CATTALINI",
@@ -165,12 +165,12 @@
    "agencia": "WILSON SONS",
    "sentido": "Imp",
    "unidade": "t",
-   "previsto": 15222.0,
+   "previsto": 17500.0,
    "realizado": null,
    "marcos": {
     "eta_inicial": "2026-12-05T12:00:00-03:00",
     "eta": "2026-12-05T12:00:00-03:00",
-    "previsto": 15222.0,
+    "previsto": 17500.0,
     "unidade": "t",
     "visto_como": {
      "esperado": "2026-11-28T13:00:17-03:00"
@@ -182,14 +182,14 @@
   {
    "berco": 141,
    "calado_chegada": 10.0,
-   "programacao": 81386,
-   "dwt": 49999.0,
-   "duv": null,
-   "loa": 183.04,
-   "embarcacao": "ARCTOS",
-   "calado_saida": 8.0,
-   "marca_programacao": null,
    "imo": "9829409",
+   "programacao": 81386,
+   "embarcacao": "ARCTOS",
+   "marca_programacao": null,
+   "calado_saida": 8.0,
+   "loa": 183.04,
+   "duv": null,
+   "dwt": 49999.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -237,14 +237,14 @@
   {
    "berco": 142,
    "calado_chegada": 7.0,
-   "programacao": 81174,
-   "dwt": 8764.0,
-   "duv": null,
-   "loa": 119.95,
-   "embarcacao": "BUENA CONFIANZA",
-   "calado_saida": 6.0,
-   "marca_programacao": null,
    "imo": "9759264",
+   "programacao": 81174,
+   "embarcacao": "BUENA CONFIANZA",
+   "marca_programacao": null,
+   "calado_saida": 6.0,
+   "loa": 119.95,
+   "duv": null,
+   "dwt": 8764.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -291,14 +291,14 @@
   },
   {
    "berco": 142,
-   "programacao": 81211,
-   "dwt": 8586.0,
-   "duv": "0546542026",
-   "loa": 115.0,
-   "embarcacao": "ISABELLA KOSAN",
-   "saldo_total": 5000.0,
-   "marca_programacao": null,
    "imo": "9342384",
+   "programacao": 81211,
+   "embarcacao": "ISABELLA KOSAN",
+   "marca_programacao": null,
+   "loa": 115.0,
+   "saldo_total": 5000.0,
+   "duv": "0546542026",
+   "dwt": 8586.0,
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -358,14 +358,14 @@
   {
    "berco": 142,
    "calado_chegada": 8.0,
-   "programacao": 81340,
-   "dwt": 44999.0,
-   "duv": "0565292026",
-   "loa": 183.2,
-   "embarcacao": "DART",
-   "calado_saida": 9.0,
-   "marca_programacao": null,
    "imo": "9697222",
+   "programacao": 81340,
+   "embarcacao": "DART",
+   "marca_programacao": null,
+   "calado_saida": 9.0,
+   "loa": 183.2,
+   "duv": "0565292026",
+   "dwt": 44999.0,
    "categoria": "ao_largo",
    "reatracacao": false,
    "cargas": [
@@ -428,14 +428,14 @@
   {
    "berco": 142,
    "calado_chegada": 10.0,
-   "programacao": 81399,
-   "dwt": 51544.0,
-   "duv": "0577932026",
-   "loa": 183.31,
-   "embarcacao": "MAERSK MALAGA",
-   "calado_saida": 9.0,
-   "marca_programacao": null,
    "imo": "9447768",
+   "programacao": 81399,
+   "embarcacao": "MAERSK MALAGA",
+   "marca_programacao": null,
+   "calado_saida": 9.0,
+   "loa": 183.31,
+   "duv": "0577932026",
+   "dwt": 51544.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -483,14 +483,14 @@
   {
    "berco": 142,
    "calado_chegada": 8.0,
-   "programacao": 81404,
-   "dwt": 8586.0,
-   "duv": null,
-   "loa": 115.0,
-   "embarcacao": "ISABELLA KOSAN",
-   "calado_saida": 7.0,
-   "marca_programacao": null,
    "imo": "9342384",
+   "programacao": 81404,
+   "embarcacao": "ISABELLA KOSAN",
+   "marca_programacao": null,
+   "calado_saida": 7.0,
+   "loa": 115.0,
+   "duv": null,
+   "dwt": 8586.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -570,7 +570,7 @@
    "desatracacao": "2026-11-30T18:10:00-03:00",
    "espera_h": 3.4,
    "estadia_berco_h": 58.2,
-   "ultima_vez": "2026-12-03T16:04:29-03:00"
+   "ultima_vez": "2026-12-03T17:04:27-03:00"
   },
   {
    "programacao": 81301,
@@ -591,7 +591,7 @@
    "desatracacao": "2026-12-02T12:55:00-03:00",
    "espera_h": 75.7,
    "estadia_berco_h": 39.4,
-   "ultima_vez": "2026-12-03T16:04:29-03:00"
+   "ultima_vez": "2026-12-03T17:04:27-03:00"
   },
   {
    "programacao": 81332,
@@ -612,7 +612,7 @@
    "desatracacao": "2026-12-03T02:43:00-03:00",
    "espera_h": 26.2,
    "estadia_berco_h": 64.0,
-   "ultima_vez": "2026-12-03T16:04:29-03:00"
+   "ultima_vez": "2026-12-03T17:04:27-03:00"
   },
   {
    "programacao": 81214,
@@ -1799,6 +1799,26 @@
   }
  ],
  "eventos": [
+  {
+   "quando": "2026-12-03T17:04:27-03:00",
+   "programacao": 81364,
+   "embarcacao": "AEGEAN C",
+   "berco": 141,
+   "tipo": "manobra",
+   "de": "CONFIRMADA",
+   "para": "EM ANDAMENTO",
+   "descricao": "Praticagem: desatracação no berço 141 de 03/12 às 16:04 agora está em andamento"
+  },
+  {
+   "quando": "2026-12-03T17:04:27-03:00",
+   "programacao": 81364,
+   "embarcacao": "AEGEAN C",
+   "berco": 141,
+   "tipo": "manobra",
+   "de": "2026-12-03T16:00:00-03:00",
+   "para": "2026-12-03T16:04:00-03:00",
+   "descricao": "Praticagem: desatracação no berço 141 remarcada de 03/12 às 16:00 para 03/12 às 16:04"
+  },
   {
    "quando": "2026-12-03T16:04:29-03:00",
    "programacao": 81364,
@@ -3778,26 +3798,6 @@
    "de": "atracado",
    "para": "despachado",
    "descricao": "WINNIPEG desatracou / despachado"
-  },
-  {
-   "quando": "2026-11-16T20:04:27-03:00",
-   "programacao": 81171,
-   "embarcacao": "WINNIPEG",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": "2026-11-16T22:30:00-03:00",
-   "para": "2026-11-17T01:30:00-03:00",
-   "descricao": "Praticagem: desatracação no berço 142 remarcada de 16/11 às 22:30 para 17/11 às 01:30"
-  },
-  {
-   "quando": "2026-11-16T19:04:27-03:00",
-   "programacao": 81056,
-   "embarcacao": "ROMULO ALMEIDA",
-   "berco": 141,
-   "tipo": "manobra",
-   "de": "PREVISTA",
-   "para": "A CONFIRMAR",
-   "descricao": "Praticagem: desatracação no berço 141 de 17/11 às 06:00 agora está a confirmar"
   }
  ]
 }
