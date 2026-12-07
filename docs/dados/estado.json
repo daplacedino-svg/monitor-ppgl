@@ -1,149 +1,36 @@
 {
- "gerado_em": "2026-12-07T15:04:29-03:00",
+ "gerado_em": "2026-12-07T16:04:28-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1192,
-  "quando": "2026-12-07T15:04:27-03:00",
+  "id": 1193,
+  "quando": "2026-12-07T16:04:27-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-07T15:06:00-03:00",
-  "navios_portal": 243,
+  "emissao_portal": "2026-12-07T16:06:00-03:00",
+  "navios_portal": 244,
   "navios_monitorados": 9,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-07T15:04:27-03:00",
- "emissao_portal": "2026-12-07T15:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-07T16:04:27-03:00",
+ "emissao_portal": "2026-12-07T16:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-07T15:00:00-03:00",
+  "atualizacao": "2026-12-07T16:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "dwt": 49999.0,
-   "loa": 183.06,
-   "berco": 141,
-   "programacao": 81367,
-   "marca_programacao": null,
-   "saldo_total": 1935.97,
-   "imo": "9828156",
-   "embarcacao": "PS SINGAPORE",
-   "duv": "0576862026",
-   "categoria": "atracado",
-   "reatracacao": false,
-   "cargas": [
-    {
-     "bordo": "BB",
-     "sentido": "Imp",
-     "agencia": "WILSON SONS",
-     "operador": "CATTALINI",
-     "mercadoria": "OUTRAS GASOLINAS, EXCETO PARA",
-     "atracacao": "2026-12-06T02:35:00-03:00",
-     "chegada": "2026-12-05T18:30:00-03:00",
-     "janela_inicio": "2026-12-06T02:35:00-03:00",
-     "janela_fim": "2026-12-07T20:55:00-03:00",
-     "prancha": 1420.26,
-     "tons_dia": 0.0,
-     "unidade": "t",
-     "previsto": 1500.0,
-     "realizado": 1241.0,
-     "saldo_operador": 259.5
-    },
-    {
-     "bordo": "BB",
-     "sentido": "Imp",
-     "agencia": "WILSON SONS",
-     "operador": "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA",
-     "mercadoria": "OUTRAS GASOLINAS, EXCETO PARA",
-     "atracacao": "2026-12-06T02:35:00-03:00",
-     "chegada": "2026-12-05T18:30:00-03:00",
-     "janela_inicio": "2026-12-06T02:35:00-03:00",
-     "janela_fim": "2026-12-07T18:37:00-03:00",
-     "prancha": 5681.07,
-     "tons_dia": 4321.0,
-     "unidade": "t",
-     "previsto": 6000.0,
-     "realizado": 4321.0,
-     "saldo_operador": 1679.4
-    },
-    {
-     "bordo": "BB",
-     "sentido": "Imp",
-     "agencia": "WILSON SONS",
-     "operador": "TERIN",
-     "mercadoria": "OUTRAS GASOLINAS, EXCETO PARA",
-     "atracacao": "2026-12-06T02:35:00-03:00",
-     "chegada": "2026-12-05T18:30:00-03:00",
-     "janela_inicio": "2026-12-06T02:35:00-03:00",
-     "janela_fim": "2026-12-07T15:56:00-03:00",
-     "prancha": 7898.655,
-     "tons_dia": 8345.0,
-     "unidade": "t",
-     "previsto": 8342.0,
-     "realizado": 8345.0,
-     "saldo_operador": -2.93
-    }
-   ],
-   "chegada": "2026-12-05T18:30:00-03:00",
-   "atracacao": "2026-12-06T02:35:00-03:00",
-   "eta": null,
-   "etb": null,
-   "janela_inicio": "2026-12-06T02:35:00-03:00",
-   "desatracacao": null,
-   "janela_fim": "2026-12-07T20:55:00-03:00",
-   "mercadoria": "OUTRAS GASOLINAS, EXCETO PARA",
-   "operadores": [
-    "CATTALINI",
-    "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA",
-    "TERIN"
-   ],
-   "agencia": "WILSON SONS",
-   "sentido": "Imp",
-   "unidade": "t",
-   "previsto": 15842.0,
-   "realizado": 13906.03,
-   "marcos": {
-    "eta_inicial": "2026-12-05T12:00:00-03:00",
-    "eta": "2026-12-05T15:00:00-03:00",
-    "previsto": 15842.0,
-    "unidade": "t",
-    "visto_como": {
-     "esperado": "2026-11-28T13:00:17-03:00",
-     "programado": "2026-12-04T17:04:28-03:00",
-     "atracado": "2026-12-07T07:01:01-03:00"
-    },
-    "chegada": "2026-12-05T18:30:00-03:00",
-    "atracacao": "2026-12-06T02:35:00-03:00",
-    "ultima_atracacao": "2026-12-06T02:35:00-03:00",
-    "realizado": 13906.03
-   },
-   "primeira_vez": "2026-11-28T13:00:17-03:00",
-   "manobras": [
-    {
-     "quando": "2026-12-07T14:40:00-03:00",
-     "tipo": "desatracacao",
-     "rotulo": "Desatracação",
-     "codigo": "DS",
-     "berco": 141,
-     "bordo": "BB",
-     "local": "P2EXT BB",
-     "situacao": "EM ANDAMENTO",
-     "casou_por": "imo"
-    }
-   ]
-  },
-  {
-   "calado_saida": 7.4,
-   "dwt": 49999.0,
-   "loa": 183.04,
-   "berco": 141,
+   "imo": "9829409",
+   "duv": "0578952026",
    "programacao": 81386,
+   "dwt": 49999.0,
    "marca_programacao": null,
    "calado_chegada": 7.4,
-   "imo": "9829409",
+   "calado_saida": 7.4,
    "embarcacao": "ARCTOS",
-   "duv": "0578952026",
+   "loa": 183.04,
+   "berco": 141,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -189,16 +76,16 @@
    "manobras": []
   },
   {
-   "calado_saida": 9.0,
-   "dwt": 49990.0,
-   "loa": 183.34,
-   "berco": 141,
+   "imo": "9794446",
+   "duv": null,
    "programacao": 81420,
+   "dwt": 49990.0,
    "marca_programacao": null,
    "calado_chegada": 10.0,
-   "imo": "9794446",
+   "calado_saida": 9.0,
    "embarcacao": "STI JARDINS",
-   "duv": null,
+   "loa": 183.34,
+   "berco": 141,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -244,16 +131,16 @@
    "manobras": []
   },
   {
-   "calado_saida": 8.0,
-   "dwt": 17739.0,
-   "loa": 155.0,
-   "berco": 141,
+   "imo": "9458157",
+   "duv": "0582352026",
    "programacao": 81426,
+   "dwt": 17739.0,
    "marca_programacao": null,
    "calado_chegada": 9.0,
-   "imo": "9458157",
+   "calado_saida": 8.0,
    "embarcacao": "GAZ SYNERGY",
-   "duv": "0582352026",
+   "loa": 155.0,
+   "berco": 141,
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -327,16 +214,16 @@
    ]
   },
   {
-   "calado_saida": 6.0,
-   "dwt": 8764.0,
-   "loa": 119.95,
-   "berco": 142,
+   "imo": "9759264",
+   "duv": null,
    "programacao": 81174,
+   "dwt": 8764.0,
    "marca_programacao": null,
    "calado_chegada": 7.0,
-   "imo": "9759264",
+   "calado_saida": 6.0,
    "embarcacao": "BUENA CONFIANZA",
-   "duv": null,
+   "loa": 119.95,
+   "berco": 142,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -382,16 +269,16 @@
    "manobras": []
   },
   {
-   "calado_saida": 9.0,
-   "dwt": 44999.0,
-   "loa": 183.2,
-   "berco": 142,
+   "imo": "9697222",
+   "duv": "0565292026",
    "programacao": 81340,
+   "dwt": 44999.0,
    "marca_programacao": null,
    "calado_chegada": 8.0,
-   "imo": "9697222",
+   "calado_saida": 9.0,
    "embarcacao": "DART",
-   "duv": "0565292026",
+   "loa": 183.2,
+   "berco": 142,
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -454,16 +341,16 @@
    ]
   },
   {
-   "calado_saida": 9.0,
-   "dwt": 51544.0,
-   "loa": 183.31,
-   "berco": 142,
+   "imo": "9447768",
+   "duv": "0577932026",
    "programacao": 81399,
+   "dwt": 51544.0,
    "marca_programacao": null,
    "calado_chegada": 10.0,
-   "imo": "9447768",
+   "calado_saida": 9.0,
    "embarcacao": "MAERSK MALAGA",
-   "duv": "0577932026",
+   "loa": 183.31,
+   "berco": 142,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -472,7 +359,7 @@
      "agencia": "LACHMANN",
      "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
      "mercadoria": "FUEL-OIL (OLEO COMBUSTIVEL)",
-     "eta": "2026-12-07T13:00:00-03:00",
+     "eta": "2026-12-09T07:00:00-03:00",
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
@@ -482,7 +369,7 @@
    ],
    "chegada": null,
    "atracacao": null,
-   "eta": "2026-12-07T13:00:00-03:00",
+   "eta": "2026-12-09T07:00:00-03:00",
    "etb": null,
    "janela_inicio": null,
    "desatracacao": null,
@@ -498,7 +385,7 @@
    "realizado": null,
    "marcos": {
     "eta_inicial": "2026-12-07T00:00:00-03:00",
-    "eta": "2026-12-07T13:00:00-03:00",
+    "eta": "2026-12-09T07:00:00-03:00",
     "previsto": 35000.0,
     "unidade": "t",
     "visto_como": {
@@ -509,16 +396,16 @@
    "manobras": []
   },
   {
-   "calado_saida": 7.0,
-   "dwt": 8586.0,
-   "loa": 115.0,
-   "berco": 142,
+   "imo": "9342384",
+   "duv": null,
    "programacao": 81404,
+   "dwt": 8586.0,
    "marca_programacao": null,
    "calado_chegada": 8.0,
-   "imo": "9342384",
+   "calado_saida": 7.0,
    "embarcacao": "ISABELLA KOSAN",
-   "duv": null,
+   "loa": 115.0,
+   "berco": 142,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -584,7 +471,30 @@
    "desatracacao": "2026-12-06T15:20:00-03:00",
    "espera_h": 97.4,
    "estadia_berco_h": 73.9,
-   "ultima_vez": "2026-12-07T15:04:27-03:00"
+   "ultima_vez": "2026-12-07T16:04:27-03:00"
+  },
+  {
+   "programacao": 81367,
+   "embarcacao": "PS SINGAPORE",
+   "imo": "9828156",
+   "berco": 141,
+   "situacao": "despachado",
+   "mercadoria": "OUTRAS GASOLINAS, EXCETO PARA + OLEO DIESEL",
+   "sentido": "Imp",
+   "operadores": [
+    "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA",
+    "CATTALINI",
+    "TERIN"
+   ],
+   "agencia": "WILSON SONS",
+   "previsto": 15842.0,
+   "unidade": "t",
+   "chegada": "2026-12-05T18:30:00-03:00",
+   "atracacao": "2026-12-06T02:35:00-03:00",
+   "desatracacao": "2026-12-07T14:43:00-03:00",
+   "espera_h": 8.1,
+   "estadia_berco_h": 36.1,
+   "ultima_vez": "2026-12-07T16:04:27-03:00"
   },
   {
    "programacao": 81301,
@@ -1857,6 +1767,16 @@
   }
  ],
  "eventos": [
+  {
+   "quando": "2026-12-07T16:04:27-03:00",
+   "programacao": 81367,
+   "embarcacao": "PS SINGAPORE",
+   "berco": 141,
+   "tipo": "status",
+   "de": "atracado",
+   "para": "despachado",
+   "descricao": "PS SINGAPORE desatracou / despachado"
+  },
   {
    "quando": "2026-12-07T15:04:27-03:00",
    "programacao": 81426,
@@ -3846,16 +3766,6 @@
    "de": "2026-11-21T05:30:00-03:00",
    "para": "2026-11-21T13:30:00-03:00",
    "descricao": "Praticagem: desatracação no berço 142 remarcada de 21/11 às 05:30 para 21/11 às 13:30"
-  },
-  {
-   "quando": "2026-11-20T16:04:29-03:00",
-   "programacao": 81214,
-   "embarcacao": "GAZ SYNERGY",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": "2026-11-21T13:30:00-03:00",
-   "para": "2026-11-21T11:00:00-03:00",
-   "descricao": "Praticagem: atracação no berço 142 remarcada de 21/11 às 13:30 para 21/11 às 11:00"
   }
  ]
 }
