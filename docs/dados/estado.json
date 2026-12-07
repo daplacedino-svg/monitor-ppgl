@@ -1,35 +1,35 @@
 {
- "gerado_em": "2026-12-07T08:04:30-03:00",
+ "gerado_em": "2026-12-07T09:04:28-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1185,
-  "quando": "2026-12-07T08:04:29-03:00",
+  "id": 1186,
+  "quando": "2026-12-07T09:04:27-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-07T08:06:00-03:00",
+  "emissao_portal": "2026-12-07T09:06:00-03:00",
   "navios_portal": 242,
   "navios_monitorados": 9,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-07T08:04:29-03:00",
- "emissao_portal": "2026-12-07T08:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-07T09:04:27-03:00",
+ "emissao_portal": "2026-12-07T09:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-07T08:00:00-03:00",
+  "atualizacao": "2026-12-07T09:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "dwt": 49999.0,
-   "marca_programacao": null,
-   "saldo_total": 3176.47,
-   "embarcacao": "PS SINGAPORE",
-   "imo": "9828156",
-   "duv": "0576862026",
-   "programacao": 81367,
    "berco": 141,
+   "programacao": 81367,
    "loa": 183.06,
+   "duv": "0576862026",
+   "imo": "9828156",
+   "dwt": 49999.0,
+   "saldo_total": 3176.47,
+   "marca_programacao": null,
+   "embarcacao": "PS SINGAPORE",
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -59,7 +59,7 @@
      "atracacao": "2026-12-06T02:35:00-03:00",
      "chegada": "2026-12-05T18:30:00-03:00",
      "janela_inicio": "2026-12-06T02:35:00-03:00",
-     "janela_fim": "2026-12-07T12:37:00-03:00",
+     "janela_fim": "2026-12-07T18:37:00-03:00",
      "prancha": 5681.07,
      "tons_dia": 4321.0,
      "unidade": "t",
@@ -121,7 +121,7 @@
    "primeira_vez": "2026-11-28T13:00:17-03:00",
    "manobras": [
     {
-     "quando": "2026-12-07T10:00:00-03:00",
+     "quando": "2026-12-07T12:00:00-03:00",
      "tipo": "desatracacao",
      "rotulo": "Desatracação",
      "codigo": "DS",
@@ -134,16 +134,16 @@
    ]
   },
   {
+   "berco": 141,
+   "programacao": 81386,
+   "loa": 183.04,
+   "duv": null,
+   "imo": "9829409",
    "dwt": 49999.0,
    "marca_programacao": null,
-   "calado_saida": 8.0,
    "embarcacao": "ARCTOS",
-   "imo": "9829409",
    "calado_chegada": 10.0,
-   "duv": null,
-   "programacao": 81386,
-   "berco": 141,
-   "loa": 183.04,
+   "calado_saida": 8.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -189,16 +189,16 @@
    "manobras": []
   },
   {
+   "berco": 141,
+   "programacao": 81420,
+   "loa": 183.34,
+   "duv": null,
+   "imo": "9794446",
    "dwt": 49990.0,
    "marca_programacao": null,
-   "calado_saida": 9.0,
    "embarcacao": "STI JARDINS",
-   "imo": "9794446",
    "calado_chegada": 10.0,
-   "duv": null,
-   "programacao": 81420,
-   "berco": 141,
-   "loa": 183.34,
+   "calado_saida": 9.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -244,16 +244,16 @@
    "manobras": []
   },
   {
+   "berco": 141,
+   "programacao": 81426,
+   "loa": 155.0,
+   "duv": "0582352026",
+   "imo": "9458157",
    "dwt": 17739.0,
    "marca_programacao": null,
-   "calado_saida": 8.0,
    "embarcacao": "GAZ SYNERGY",
-   "imo": "9458157",
    "calado_chegada": 9.0,
-   "duv": "0582352026",
-   "programacao": 81426,
-   "berco": 141,
-   "loa": 155.0,
+   "calado_saida": 8.0,
    "categoria": "ao_largo",
    "reatracacao": false,
    "cargas": [
@@ -314,16 +314,16 @@
    ]
   },
   {
+   "berco": 142,
+   "programacao": 81174,
+   "loa": 119.95,
+   "duv": null,
+   "imo": "9759264",
    "dwt": 8764.0,
    "marca_programacao": null,
-   "calado_saida": 6.0,
    "embarcacao": "BUENA CONFIANZA",
-   "imo": "9759264",
    "calado_chegada": 7.0,
-   "duv": null,
-   "programacao": 81174,
-   "berco": 142,
-   "loa": 119.95,
+   "calado_saida": 6.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -369,16 +369,16 @@
    "manobras": []
   },
   {
+   "berco": 142,
+   "programacao": 81340,
+   "loa": 183.2,
+   "duv": "0565292026",
+   "imo": "9697222",
    "dwt": 44999.0,
    "marca_programacao": null,
-   "calado_saida": 9.0,
    "embarcacao": "DART",
-   "imo": "9697222",
    "calado_chegada": 8.0,
-   "duv": "0565292026",
-   "programacao": 81340,
-   "berco": 142,
-   "loa": 183.2,
+   "calado_saida": 9.0,
    "categoria": "ao_largo",
    "reatracacao": false,
    "cargas": [
@@ -439,16 +439,16 @@
    ]
   },
   {
+   "berco": 142,
+   "programacao": 81399,
+   "loa": 183.31,
+   "duv": "0577932026",
+   "imo": "9447768",
    "dwt": 51544.0,
    "marca_programacao": null,
-   "calado_saida": 9.0,
    "embarcacao": "MAERSK MALAGA",
-   "imo": "9447768",
    "calado_chegada": 10.0,
-   "duv": "0577932026",
-   "programacao": 81399,
-   "berco": 142,
-   "loa": 183.31,
+   "calado_saida": 9.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -494,16 +494,16 @@
    "manobras": []
   },
   {
+   "berco": 142,
+   "programacao": 81404,
+   "loa": 115.0,
+   "duv": null,
+   "imo": "9342384",
    "dwt": 8586.0,
    "marca_programacao": null,
-   "calado_saida": 7.0,
    "embarcacao": "ISABELLA KOSAN",
-   "imo": "9342384",
    "calado_chegada": 8.0,
-   "duv": null,
-   "programacao": 81404,
-   "berco": 142,
-   "loa": 115.0,
+   "calado_saida": 7.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -569,7 +569,7 @@
    "desatracacao": "2026-12-06T15:20:00-03:00",
    "espera_h": 97.4,
    "estadia_berco_h": 73.9,
-   "ultima_vez": "2026-12-07T08:04:29-03:00"
+   "ultima_vez": "2026-12-07T09:04:27-03:00"
   },
   {
    "programacao": 81301,
@@ -1842,6 +1842,16 @@
   }
  ],
  "eventos": [
+  {
+   "quando": "2026-12-07T09:04:27-03:00",
+   "programacao": 81367,
+   "embarcacao": "PS SINGAPORE",
+   "berco": 141,
+   "tipo": "manobra",
+   "de": "2026-12-07T10:00:00-03:00",
+   "para": "2026-12-07T12:00:00-03:00",
+   "descricao": "Praticagem: desatracação no berço 141 remarcada de 07/12 às 10:00 para 07/12 às 12:00"
+  },
   {
    "quando": "2026-12-07T07:01:01-03:00",
    "programacao": 81426,
@@ -3831,16 +3841,6 @@
    "de": "CONFIRMADA",
    "para": "EM ANDAMENTO",
    "descricao": "Praticagem: atracação no berço 141 de 19/11 às 17:27 agora está em andamento"
-  },
-  {
-   "quando": "2026-11-19T18:04:28-03:00",
-   "programacao": 81176,
-   "embarcacao": "ELANDRA STAR",
-   "berco": 141,
-   "tipo": "manobra",
-   "de": "2026-11-19T18:00:00-03:00",
-   "para": "2026-11-19T17:27:00-03:00",
-   "descricao": "Praticagem: atracação no berço 141 remarcada de 19/11 às 18:00 para 19/11 às 17:27"
   }
  ]
 }
