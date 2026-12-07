@@ -1,35 +1,35 @@
 {
- "gerado_em": "2026-12-07T11:04:28-03:00",
+ "gerado_em": "2026-12-07T12:04:28-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1188,
-  "quando": "2026-12-07T11:04:27-03:00",
+  "id": 1189,
+  "quando": "2026-12-07T12:04:27-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-07T11:06:00-03:00",
+  "emissao_portal": "2026-12-07T12:06:00-03:00",
   "navios_portal": 245,
   "navios_monitorados": 9,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-07T11:04:27-03:00",
- "emissao_portal": "2026-12-07T11:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-07T12:04:27-03:00",
+ "emissao_portal": "2026-12-07T12:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-07T11:00:00-03:00",
+  "atualizacao": "2026-12-07T12:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "saldo_total": 3176.47,
+   "marca_programacao": null,
    "programacao": 81367,
    "loa": 183.06,
-   "dwt": 49999.0,
-   "marca_programacao": null,
-   "embarcacao": "PS SINGAPORE",
-   "berco": 141,
    "imo": "9828156",
+   "dwt": 49999.0,
+   "berco": 141,
+   "saldo_total": 3176.47,
    "duv": "0576862026",
+   "embarcacao": "PS SINGAPORE",
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -134,16 +134,16 @@
    ]
   },
   {
-   "calado_chegada": 7.4,
+   "marca_programacao": null,
    "calado_saida": 7.4,
    "programacao": 81386,
    "loa": 183.04,
-   "dwt": 49999.0,
-   "marca_programacao": null,
-   "embarcacao": "ARCTOS",
-   "berco": 141,
    "imo": "9829409",
+   "dwt": 49999.0,
+   "berco": 141,
+   "calado_chegada": 7.4,
    "duv": "0578952026",
+   "embarcacao": "ARCTOS",
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -189,16 +189,16 @@
    "manobras": []
   },
   {
-   "calado_chegada": 10.0,
+   "marca_programacao": null,
    "calado_saida": 9.0,
    "programacao": 81420,
    "loa": 183.34,
-   "dwt": 49990.0,
-   "marca_programacao": null,
-   "embarcacao": "STI JARDINS",
-   "berco": 141,
    "imo": "9794446",
+   "dwt": 49990.0,
+   "berco": 141,
+   "calado_chegada": 10.0,
    "duv": null,
+   "embarcacao": "STI JARDINS",
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -244,26 +244,27 @@
    "manobras": []
   },
   {
-   "calado_chegada": 9.0,
+   "marca_programacao": null,
    "calado_saida": 8.0,
    "programacao": 81426,
    "loa": 155.0,
-   "dwt": 17739.0,
-   "marca_programacao": null,
-   "embarcacao": "GAZ SYNERGY",
-   "berco": 141,
    "imo": "9458157",
+   "dwt": 17739.0,
+   "berco": 141,
+   "calado_chegada": 9.0,
    "duv": "0582352026",
-   "categoria": "ao_largo",
+   "embarcacao": "GAZ SYNERGY",
+   "categoria": "programado",
    "reatracacao": false,
    "cargas": [
     {
+     "bordo": "QB",
      "sentido": "Imp",
      "agencia": "LACHMANN",
      "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
      "mercadoria": "GLP",
-     "eta": "2026-12-06T07:00:00-03:00",
      "chegada": "2026-12-06T09:00:00-03:00",
+     "etb": null,
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
@@ -273,7 +274,7 @@
    ],
    "chegada": "2026-12-06T09:00:00-03:00",
    "atracacao": null,
-   "eta": "2026-12-06T07:00:00-03:00",
+   "eta": null,
    "etb": null,
    "janela_inicio": null,
    "desatracacao": null,
@@ -294,7 +295,8 @@
     "unidade": "t",
     "visto_como": {
      "esperado": "2026-12-04T17:04:28-03:00",
-     "ao_largo": "2026-12-07T07:01:01-03:00"
+     "ao_largo": "2026-12-07T07:01:01-03:00",
+     "programado": "2026-12-07T12:04:27-03:00"
     },
     "chegada": "2026-12-06T09:00:00-03:00"
    },
@@ -314,16 +316,16 @@
    ]
   },
   {
-   "calado_chegada": 7.0,
+   "marca_programacao": null,
    "calado_saida": 6.0,
    "programacao": 81174,
    "loa": 119.95,
-   "dwt": 8764.0,
-   "marca_programacao": null,
-   "embarcacao": "BUENA CONFIANZA",
-   "berco": 142,
    "imo": "9759264",
+   "dwt": 8764.0,
+   "berco": 142,
+   "calado_chegada": 7.0,
    "duv": null,
+   "embarcacao": "BUENA CONFIANZA",
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -369,26 +371,27 @@
    "manobras": []
   },
   {
-   "calado_chegada": 8.0,
+   "marca_programacao": null,
    "calado_saida": 9.0,
    "programacao": 81340,
    "loa": 183.2,
-   "dwt": 44999.0,
-   "marca_programacao": null,
-   "embarcacao": "DART",
-   "berco": 142,
    "imo": "9697222",
+   "dwt": 44999.0,
+   "berco": 142,
+   "calado_chegada": 8.0,
    "duv": "0565292026",
-   "categoria": "ao_largo",
+   "embarcacao": "DART",
+   "categoria": "programado",
    "reatracacao": false,
    "cargas": [
     {
+     "bordo": "QB",
      "sentido": "Exp",
      "agencia": "LACHMANN",
      "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
      "mercadoria": "FUEL-OIL (OLEO COMBUSTIVEL)",
-     "eta": "2026-12-05T07:00:00-03:00",
      "chegada": "2026-11-29T23:00:00-03:00",
+     "etb": null,
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
@@ -398,7 +401,7 @@
    ],
    "chegada": "2026-11-29T23:00:00-03:00",
    "atracacao": null,
-   "eta": "2026-12-05T07:00:00-03:00",
+   "eta": null,
    "etb": null,
    "janela_inicio": null,
    "desatracacao": null,
@@ -419,7 +422,8 @@
     "unidade": "t",
     "visto_como": {
      "esperado": "2026-11-24T18:04:27-03:00",
-     "ao_largo": "2026-11-30T11:04:28-03:00"
+     "ao_largo": "2026-11-30T11:04:28-03:00",
+     "programado": "2026-12-07T12:04:27-03:00"
     },
     "chegada": "2026-11-29T23:00:00-03:00"
    },
@@ -439,16 +443,16 @@
    ]
   },
   {
-   "calado_chegada": 10.0,
+   "marca_programacao": null,
    "calado_saida": 9.0,
    "programacao": 81399,
    "loa": 183.31,
-   "dwt": 51544.0,
-   "marca_programacao": null,
-   "embarcacao": "MAERSK MALAGA",
-   "berco": 142,
    "imo": "9447768",
+   "dwt": 51544.0,
+   "berco": 142,
+   "calado_chegada": 10.0,
    "duv": "0577932026",
+   "embarcacao": "MAERSK MALAGA",
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -457,7 +461,7 @@
      "agencia": "LACHMANN",
      "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
      "mercadoria": "FUEL-OIL (OLEO COMBUSTIVEL)",
-     "eta": "2026-12-07T00:00:00-03:00",
+     "eta": "2026-12-07T13:00:00-03:00",
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
@@ -467,7 +471,7 @@
    ],
    "chegada": null,
    "atracacao": null,
-   "eta": "2026-12-07T00:00:00-03:00",
+   "eta": "2026-12-07T13:00:00-03:00",
    "etb": null,
    "janela_inicio": null,
    "desatracacao": null,
@@ -483,7 +487,7 @@
    "realizado": null,
    "marcos": {
     "eta_inicial": "2026-12-07T00:00:00-03:00",
-    "eta": "2026-12-07T00:00:00-03:00",
+    "eta": "2026-12-07T13:00:00-03:00",
     "previsto": 35000.0,
     "unidade": "t",
     "visto_como": {
@@ -494,16 +498,16 @@
    "manobras": []
   },
   {
-   "calado_chegada": 8.0,
+   "marca_programacao": null,
    "calado_saida": 7.0,
    "programacao": 81404,
    "loa": 115.0,
-   "dwt": 8586.0,
-   "marca_programacao": null,
-   "embarcacao": "ISABELLA KOSAN",
-   "berco": 142,
    "imo": "9342384",
+   "dwt": 8586.0,
+   "berco": 142,
+   "calado_chegada": 8.0,
    "duv": null,
+   "embarcacao": "ISABELLA KOSAN",
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -569,7 +573,7 @@
    "desatracacao": "2026-12-06T15:20:00-03:00",
    "espera_h": 97.4,
    "estadia_berco_h": 73.9,
-   "ultima_vez": "2026-12-07T11:04:27-03:00"
+   "ultima_vez": "2026-12-07T12:04:27-03:00"
   },
   {
    "programacao": 81301,
@@ -1842,6 +1846,26 @@
   }
  ],
  "eventos": [
+  {
+   "quando": "2026-12-07T12:04:27-03:00",
+   "programacao": 81340,
+   "embarcacao": "DART",
+   "berco": 142,
+   "tipo": "status",
+   "de": "ao_largo",
+   "para": "programado",
+   "descricao": "DART foi programado para atracação"
+  },
+  {
+   "quando": "2026-12-07T12:04:27-03:00",
+   "programacao": 81426,
+   "embarcacao": "GAZ SYNERGY",
+   "berco": 141,
+   "tipo": "status",
+   "de": "ao_largo",
+   "para": "programado",
+   "descricao": "GAZ SYNERGY foi programado para atracação"
+  },
   {
    "quando": "2026-12-07T11:04:27-03:00",
    "programacao": 81426,
@@ -3821,26 +3845,6 @@
    "de": "programado",
    "para": "atracado",
    "descricao": "ELANDRA STAR atracou"
-  },
-  {
-   "quando": "2026-11-19T23:04:29-03:00",
-   "programacao": 81105,
-   "embarcacao": "CLEAN JUSTICE",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": "CONFIRMADA",
-   "para": "PRÁTICO NA LANCHA",
-   "descricao": "Praticagem: atracação no berço 142 de 19/11 às 23:30 agora está prático na lancha"
-  },
-  {
-   "quando": "2026-11-19T22:04:28-03:00",
-   "programacao": 81105,
-   "embarcacao": "CLEAN JUSTICE",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": "A CONFIRMAR",
-   "para": "CONFIRMADA",
-   "descricao": "Praticagem: atracação no berço 142 de 19/11 às 23:30 agora está confirmada"
   }
  ]
 }
