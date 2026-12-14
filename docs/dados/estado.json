@@ -1,36 +1,36 @@
 {
- "gerado_em": "2026-12-14T14:04:29-03:00",
+ "gerado_em": "2026-12-14T15:04:28-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1216,
-  "quando": "2026-12-14T14:04:27-03:00",
+  "id": 1217,
+  "quando": "2026-12-14T15:04:27-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-14T14:06:00-03:00",
-  "navios_portal": 228,
+  "emissao_portal": "2026-12-14T15:06:00-03:00",
+  "navios_portal": 225,
   "navios_monitorados": 8,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-14T14:04:27-03:00",
- "emissao_portal": "2026-12-14T14:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-14T15:04:27-03:00",
+ "emissao_portal": "2026-12-14T15:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-14T14:00:00-03:00",
+  "atualizacao": "2026-12-14T15:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "imo": "9342384",
-   "embarcacao": "ISABELLA KOSAN",
-   "duv": "0587562026",
-   "programacao": 81404,
-   "marca_programacao": null,
-   "calado_saida": 6.0,
-   "berco": 141,
    "dwt": 8586.0,
-   "loa": 115.0,
+   "imo": "9342384",
    "calado_chegada": 6.7,
+   "berco": 141,
+   "embarcacao": "ISABELLA KOSAN",
+   "programacao": 81404,
+   "loa": 115.0,
+   "calado_saida": 6.0,
+   "duv": "0587562026",
+   "marca_programacao": null,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -76,16 +76,16 @@
    "manobras": []
   },
   {
-   "imo": "9794446",
-   "embarcacao": "STI JARDINS",
-   "duv": "0588232026",
-   "programacao": 81420,
-   "marca_programacao": null,
-   "calado_saida": 9.5,
-   "berco": 141,
    "dwt": 49990.0,
-   "loa": 183.34,
+   "imo": "9794446",
    "calado_chegada": 11.55,
+   "berco": 141,
+   "embarcacao": "STI JARDINS",
+   "programacao": 81420,
+   "loa": 183.34,
+   "calado_saida": 9.5,
+   "duv": "0588232026",
+   "marca_programacao": null,
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -135,16 +135,16 @@
    "manobras": []
   },
   {
-   "imo": "9798375",
-   "embarcacao": "AGIOI FANENDES",
-   "duv": "0589712026",
-   "programacao": 81453,
-   "marca_programacao": null,
-   "calado_saida": 8.0,
-   "berco": 141,
    "dwt": 49996.0,
-   "loa": 183.06,
+   "imo": "9798375",
    "calado_chegada": 8.65,
+   "berco": 141,
+   "embarcacao": "AGIOI FANENDES",
+   "programacao": 81453,
+   "loa": 183.06,
+   "calado_saida": 8.0,
+   "duv": "0589712026",
+   "marca_programacao": null,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -190,16 +190,16 @@
    "manobras": []
   },
   {
-   "imo": "9759264",
-   "embarcacao": "BUENA CONFIANZA",
-   "duv": null,
-   "programacao": 81174,
-   "marca_programacao": null,
-   "calado_saida": 6.0,
-   "berco": 142,
    "dwt": 8764.0,
-   "loa": 119.95,
+   "imo": "9759264",
    "calado_chegada": 7.0,
+   "berco": 142,
+   "embarcacao": "BUENA CONFIANZA",
+   "programacao": 81174,
+   "loa": 119.95,
+   "calado_saida": 6.0,
+   "duv": null,
+   "marca_programacao": null,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -208,7 +208,7 @@
      "agencia": "LACHMANN",
      "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
      "mercadoria": "GLP",
-     "eta": "2026-12-11T19:00:00-03:00",
+     "eta": "2026-12-15T19:00:00-03:00",
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
@@ -218,7 +218,7 @@
    ],
    "chegada": null,
    "atracacao": null,
-   "eta": "2026-12-11T19:00:00-03:00",
+   "eta": "2026-12-15T19:00:00-03:00",
    "etb": null,
    "janela_inicio": null,
    "desatracacao": null,
@@ -234,7 +234,7 @@
    "realizado": null,
    "marcos": {
     "eta_inicial": "2026-11-16T07:00:00-03:00",
-    "eta": "2026-12-11T19:00:00-03:00",
+    "eta": "2026-12-15T19:00:00-03:00",
     "previsto": 7000.0,
     "unidade": "t",
     "visto_como": {
@@ -245,16 +245,16 @@
    "manobras": []
   },
   {
-   "imo": "9786217",
-   "embarcacao": "MAERSK CYPRUS",
-   "duv": "0590462026",
-   "programacao": 81465,
-   "marca_programacao": null,
-   "calado_saida": 7.5,
-   "berco": 142,
    "dwt": 49919.4,
-   "loa": 183.15,
+   "imo": "9786217",
    "calado_chegada": 8.6,
+   "berco": 142,
+   "embarcacao": "MAERSK CYPRUS",
+   "programacao": 81465,
+   "loa": 183.15,
+   "calado_saida": 7.5,
+   "duv": "0590462026",
+   "marca_programacao": null,
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -323,7 +323,7 @@
    "desatracacao": "2026-12-13T06:30:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-14T14:04:27-03:00"
+   "ultima_vez": "2026-12-14T15:04:27-03:00"
   },
   {
    "programacao": 81440,
@@ -344,7 +344,7 @@
    "desatracacao": "2026-12-11T16:10:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-14T14:04:27-03:00"
+   "ultima_vez": "2026-12-14T15:04:27-03:00"
   },
   {
    "programacao": 81444,
@@ -365,7 +365,7 @@
    "desatracacao": "2026-12-12T19:45:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-14T14:04:27-03:00"
+   "ultima_vez": "2026-12-14T15:04:27-03:00"
   },
   {
    "programacao": 81426,
