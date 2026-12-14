@@ -1,36 +1,36 @@
 {
- "gerado_em": "2026-12-14T10:04:29-03:00",
+ "gerado_em": "2026-12-14T11:04:29-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1212,
-  "quando": "2026-12-14T10:04:27-03:00",
+  "id": 1213,
+  "quando": "2026-12-14T11:04:27-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-14T10:06:00-03:00",
-  "navios_portal": 224,
+  "emissao_portal": "2026-12-14T11:06:00-03:00",
+  "navios_portal": 229,
   "navios_monitorados": 8,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-14T10:04:27-03:00",
- "emissao_portal": "2026-12-14T10:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-14T11:04:27-03:00",
+ "emissao_portal": "2026-12-14T11:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-14T10:00:00-03:00",
+  "atualizacao": "2026-12-14T11:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "marca_programacao": null,
    "embarcacao": "ISABELLA KOSAN",
+   "marca_programacao": null,
+   "loa": 115.0,
    "imo": "9342384",
-   "berco": 141,
-   "duv": "0587562026",
    "calado_chegada": 6.7,
    "dwt": 8586.0,
-   "loa": 115.0,
-   "calado_saida": 6.0,
    "programacao": 81404,
+   "duv": "0587562026",
+   "berco": 141,
+   "calado_saida": 6.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -76,16 +76,16 @@
    "manobras": []
   },
   {
-   "marca_programacao": null,
    "embarcacao": "STI JARDINS",
+   "marca_programacao": null,
+   "loa": 183.34,
    "imo": "9794446",
-   "berco": 141,
-   "duv": "0588232026",
    "calado_chegada": 11.55,
    "dwt": 49990.0,
-   "loa": 183.34,
-   "calado_saida": 9.5,
    "programacao": 81420,
+   "duv": "0588232026",
+   "berco": 141,
+   "calado_saida": 9.5,
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -147,16 +147,16 @@
    ]
   },
   {
-   "marca_programacao": null,
    "embarcacao": "AGIOI FANENDES",
+   "marca_programacao": null,
+   "loa": 183.06,
    "imo": "9798375",
-   "berco": 141,
-   "duv": "0589712026",
    "calado_chegada": 8.65,
    "dwt": 49996.0,
-   "loa": 183.06,
-   "calado_saida": 8.0,
    "programacao": 81453,
+   "duv": "0589712026",
+   "berco": 141,
+   "calado_saida": 8.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -202,16 +202,16 @@
    "manobras": []
   },
   {
-   "marca_programacao": null,
    "embarcacao": "MAERSK CYPRUS",
-   "imo": "9786217",
-   "berco": 141,
-   "duv": "0590462026",
-   "calado_chegada": 11.0,
-   "dwt": 49919.4,
+   "marca_programacao": null,
    "loa": 183.15,
-   "calado_saida": 9.0,
+   "imo": "9786217",
+   "calado_chegada": 8.6,
+   "dwt": 49919.4,
    "programacao": 81465,
+   "duv": "0590462026",
+   "berco": 141,
+   "calado_saida": 7.5,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -220,7 +220,7 @@
      "agencia": "TRANSATLANTICA",
      "operador": "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA",
      "mercadoria": "GASOLINAS",
-     "eta": "2026-12-14T04:00:00-03:00",
+     "eta": "2026-12-14T23:00:00-03:00",
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
@@ -230,7 +230,7 @@
    ],
    "chegada": null,
    "atracacao": null,
-   "eta": "2026-12-14T04:00:00-03:00",
+   "eta": "2026-12-14T23:00:00-03:00",
    "etb": null,
    "janela_inicio": null,
    "desatracacao": null,
@@ -246,7 +246,7 @@
    "realizado": null,
    "marcos": {
     "eta_inicial": "2026-12-13T22:00:00-03:00",
-    "eta": "2026-12-14T04:00:00-03:00",
+    "eta": "2026-12-14T23:00:00-03:00",
     "previsto": 15232.0,
     "unidade": "t",
     "visto_como": {
@@ -257,16 +257,16 @@
    "manobras": []
   },
   {
-   "marca_programacao": null,
    "embarcacao": "BUENA CONFIANZA",
+   "marca_programacao": null,
+   "loa": 119.95,
    "imo": "9759264",
-   "berco": 142,
-   "duv": null,
    "calado_chegada": 7.0,
    "dwt": 8764.0,
-   "loa": 119.95,
-   "calado_saida": 6.0,
    "programacao": 81174,
+   "duv": null,
+   "berco": 142,
+   "calado_saida": 6.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -332,7 +332,7 @@
    "desatracacao": "2026-12-13T06:30:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-14T10:04:27-03:00"
+   "ultima_vez": "2026-12-14T11:04:27-03:00"
   },
   {
    "programacao": 81440,
@@ -353,7 +353,7 @@
    "desatracacao": "2026-12-11T16:10:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-14T10:04:27-03:00"
+   "ultima_vez": "2026-12-14T11:04:27-03:00"
   },
   {
    "programacao": 81444,
@@ -374,7 +374,7 @@
    "desatracacao": "2026-12-12T19:45:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-14T10:04:27-03:00"
+   "ultima_vez": "2026-12-14T11:04:27-03:00"
   },
   {
    "programacao": 81426,
