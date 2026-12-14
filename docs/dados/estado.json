@@ -1,36 +1,36 @@
 {
- "gerado_em": "2026-12-14T18:04:28-03:00",
+ "gerado_em": "2026-12-14T19:04:29-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1220,
-  "quando": "2026-12-14T18:04:27-03:00",
+  "id": 1221,
+  "quando": "2026-12-14T19:04:27-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-14T18:06:00-03:00",
+  "emissao_portal": "2026-12-14T19:06:00-03:00",
   "navios_portal": 226,
   "navios_monitorados": 8,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-14T18:04:27-03:00",
- "emissao_portal": "2026-12-14T18:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-14T19:04:27-03:00",
+ "emissao_portal": "2026-12-14T19:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-14T18:00:00-03:00",
+  "atualizacao": "2026-12-14T19:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "marca_programacao": null,
-   "dwt": 8586.0,
    "embarcacao": "ISABELLA KOSAN",
-   "duv": "0587562026",
+   "dwt": 8586.0,
    "calado_saida": 6.0,
    "berco": 141,
-   "programacao": 81404,
+   "duv": "0587562026",
    "imo": "9342384",
-   "loa": 115.0,
    "calado_chegada": 6.7,
+   "marca_programacao": null,
+   "programacao": 81404,
+   "loa": 115.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -76,16 +76,16 @@
    "manobras": []
   },
   {
-   "marca_programacao": null,
-   "dwt": 49990.0,
    "embarcacao": "STI JARDINS",
-   "duv": "0588232026",
+   "dwt": 49990.0,
    "calado_saida": 9.5,
    "berco": 141,
-   "programacao": 81420,
+   "duv": "0588232026",
    "imo": "9794446",
-   "loa": 183.34,
    "calado_chegada": 11.55,
+   "marca_programacao": null,
+   "programacao": 81420,
+   "loa": 183.34,
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -147,16 +147,16 @@
    ]
   },
   {
-   "marca_programacao": null,
-   "dwt": 49996.0,
    "embarcacao": "AGIOI FANENDES",
-   "duv": "0589712026",
+   "dwt": 49996.0,
    "calado_saida": 8.0,
    "berco": 141,
-   "programacao": 81453,
+   "duv": "0589712026",
    "imo": "9798375",
-   "loa": 183.06,
    "calado_chegada": 8.65,
+   "marca_programacao": null,
+   "programacao": 81453,
+   "loa": 183.06,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -202,16 +202,16 @@
    "manobras": []
   },
   {
-   "marca_programacao": null,
-   "dwt": 50158.6,
    "embarcacao": "AEGEAN C",
-   "duv": null,
+   "dwt": 50158.6,
    "calado_saida": 9.0,
    "berco": 141,
-   "programacao": 81483,
+   "duv": null,
    "imo": "1019773",
-   "loa": 182.9,
    "calado_chegada": 10.0,
+   "marca_programacao": null,
+   "programacao": 81483,
+   "loa": 182.9,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -257,16 +257,16 @@
    "manobras": []
   },
   {
-   "marca_programacao": null,
-   "dwt": 8764.0,
    "embarcacao": "BUENA CONFIANZA",
-   "duv": null,
+   "dwt": 8764.0,
    "calado_saida": 6.0,
    "berco": 142,
-   "programacao": 81174,
+   "duv": null,
    "imo": "9759264",
-   "loa": 119.95,
    "calado_chegada": 7.0,
+   "marca_programacao": null,
+   "programacao": 81174,
+   "loa": 119.95,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -312,16 +312,16 @@
    "manobras": []
   },
   {
-   "marca_programacao": null,
-   "dwt": 49919.4,
    "embarcacao": "MAERSK CYPRUS",
-   "duv": "0590462026",
+   "dwt": 49919.4,
    "calado_saida": 7.5,
    "berco": 142,
-   "programacao": 81465,
+   "duv": "0590462026",
    "imo": "9786217",
-   "loa": 183.15,
    "calado_chegada": 8.6,
+   "marca_programacao": null,
+   "programacao": 81465,
+   "loa": 183.15,
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -402,7 +402,7 @@
    "desatracacao": "2026-12-13T06:30:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-14T18:04:27-03:00"
+   "ultima_vez": "2026-12-14T19:04:27-03:00"
   },
   {
    "programacao": 81444,
@@ -423,7 +423,7 @@
    "desatracacao": "2026-12-12T19:45:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-14T18:04:27-03:00"
+   "ultima_vez": "2026-12-14T19:04:27-03:00"
   },
   {
    "programacao": 81440,
