@@ -1,36 +1,36 @@
 {
- "gerado_em": "2026-12-14T21:04:28-03:00",
+ "gerado_em": "2026-12-14T22:04:28-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1223,
-  "quando": "2026-12-14T21:04:27-03:00",
+  "id": 1224,
+  "quando": "2026-12-14T22:04:27-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-14T21:06:00-03:00",
+  "emissao_portal": "2026-12-14T22:06:00-03:00",
   "navios_portal": 225,
   "navios_monitorados": 8,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-14T21:04:27-03:00",
- "emissao_portal": "2026-12-14T21:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-14T22:04:27-03:00",
+ "emissao_portal": "2026-12-14T22:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-14T21:00:00-03:00",
+  "atualizacao": "2026-12-14T22:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "programacao": 81404,
    "loa": 115.0,
-   "duv": "0587562026",
-   "berco": 141,
-   "dwt": 8586.0,
-   "imo": "9342384",
-   "embarcacao": "ISABELLA KOSAN",
    "calado_saida": 6.0,
    "marca_programacao": null,
+   "imo": "9342384",
+   "dwt": 8586.0,
+   "duv": "0587562026",
    "calado_chegada": 6.7,
+   "embarcacao": "ISABELLA KOSAN",
+   "programacao": 81404,
+   "berco": 141,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -76,16 +76,16 @@
    "manobras": []
   },
   {
-   "programacao": 81420,
    "loa": 183.34,
-   "duv": "0588232026",
-   "berco": 141,
-   "dwt": 49990.0,
-   "imo": "9794446",
-   "embarcacao": "STI JARDINS",
    "calado_saida": 9.5,
    "marca_programacao": null,
+   "imo": "9794446",
+   "dwt": 49990.0,
+   "duv": "0588232026",
    "calado_chegada": 11.55,
+   "embarcacao": "STI JARDINS",
+   "programacao": 81420,
+   "berco": 141,
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -147,16 +147,16 @@
    ]
   },
   {
-   "programacao": 81453,
    "loa": 183.06,
-   "duv": "0589712026",
-   "berco": 141,
-   "dwt": 49996.0,
-   "imo": "9798375",
-   "embarcacao": "AGIOI FANENDES",
    "calado_saida": 8.0,
    "marca_programacao": null,
+   "imo": "9798375",
+   "dwt": 49996.0,
+   "duv": "0589712026",
    "calado_chegada": 8.65,
+   "embarcacao": "AGIOI FANENDES",
+   "programacao": 81453,
+   "berco": 141,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -202,16 +202,16 @@
    "manobras": []
   },
   {
-   "programacao": 81483,
    "loa": 182.9,
-   "duv": null,
-   "berco": 141,
-   "dwt": 50158.6,
-   "imo": "1019773",
-   "embarcacao": "AEGEAN C",
    "calado_saida": 9.0,
    "marca_programacao": null,
+   "imo": "1019773",
+   "dwt": 50158.6,
+   "duv": null,
    "calado_chegada": 10.0,
+   "embarcacao": "AEGEAN C",
+   "programacao": 81483,
+   "berco": 141,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -257,16 +257,16 @@
    "manobras": []
   },
   {
-   "programacao": 81174,
    "loa": 119.95,
-   "duv": null,
-   "berco": 142,
-   "dwt": 8764.0,
-   "imo": "9759264",
-   "embarcacao": "BUENA CONFIANZA",
    "calado_saida": 6.0,
    "marca_programacao": null,
+   "imo": "9759264",
+   "dwt": 8764.0,
+   "duv": null,
    "calado_chegada": 7.0,
+   "embarcacao": "BUENA CONFIANZA",
+   "programacao": 81174,
+   "berco": 142,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -312,16 +312,16 @@
    "manobras": []
   },
   {
-   "programacao": 81465,
    "loa": 183.15,
-   "duv": "0590462026",
-   "berco": 142,
-   "dwt": 49919.4,
-   "imo": "9786217",
-   "embarcacao": "MAERSK CYPRUS",
    "calado_saida": 7.5,
    "marca_programacao": null,
+   "imo": "9786217",
+   "dwt": 49919.4,
+   "duv": "0590462026",
    "calado_chegada": 8.6,
+   "embarcacao": "MAERSK CYPRUS",
+   "programacao": 81465,
+   "berco": 142,
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -369,14 +369,14 @@
    "primeira_vez": "2026-12-10T09:04:29-03:00",
    "manobras": [
     {
-     "quando": "2026-12-15T08:00:00-03:00",
+     "quando": "2026-12-15T06:00:00-03:00",
      "tipo": "atracacao",
      "rotulo": "Atracação",
      "codigo": "EA",
      "berco": 142,
      "bordo": "BE",
      "local": "P2INT BE",
-     "situacao": "PREVISTA",
+     "situacao": "A CONFIRMAR",
      "casou_por": "imo"
     }
    ]
@@ -402,7 +402,7 @@
    "desatracacao": "2026-12-13T06:30:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-14T21:04:27-03:00"
+   "ultima_vez": "2026-12-14T22:04:27-03:00"
   },
   {
    "programacao": 81444,
@@ -423,7 +423,7 @@
    "desatracacao": "2026-12-12T19:45:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-14T21:04:27-03:00"
+   "ultima_vez": "2026-12-14T22:04:27-03:00"
   },
   {
    "programacao": 81440,
@@ -1845,6 +1845,26 @@
   }
  ],
  "eventos": [
+  {
+   "quando": "2026-12-14T22:04:27-03:00",
+   "programacao": 81465,
+   "embarcacao": "MAERSK CYPRUS",
+   "berco": 142,
+   "tipo": "manobra",
+   "de": "PREVISTA",
+   "para": "A CONFIRMAR",
+   "descricao": "Praticagem: atracação no berço 142 de 15/12 às 06:00 agora está a confirmar"
+  },
+  {
+   "quando": "2026-12-14T22:04:27-03:00",
+   "programacao": 81465,
+   "embarcacao": "MAERSK CYPRUS",
+   "berco": 142,
+   "tipo": "manobra",
+   "de": "2026-12-15T08:00:00-03:00",
+   "para": "2026-12-15T06:00:00-03:00",
+   "descricao": "Praticagem: atracação no berço 142 remarcada de 15/12 às 08:00 para 15/12 às 06:00"
+  },
   {
    "quando": "2026-12-14T16:04:27-03:00",
    "programacao": 81420,
@@ -3824,26 +3844,6 @@
    "de": null,
    "para": "esperado",
    "descricao": "CRISTALLINA entrou no line-up do berço 142 (Esperado)"
-  },
-  {
-   "quando": "2026-11-23T16:04:28-03:00",
-   "programacao": 81209,
-   "embarcacao": "AEGEAN C",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": "2026-11-24T19:30:00-03:00",
-   "para": "2026-11-24T05:00:00-03:00",
-   "descricao": "Praticagem: atracação no berço 142 remarcada de 24/11 às 19:30 para 24/11 às 05:00"
-  },
-  {
-   "quando": "2026-11-23T13:12:11-03:00",
-   "programacao": 81209,
-   "embarcacao": "AEGEAN C",
-   "berco": 141,
-   "tipo": "manobra",
-   "de": "2026-11-24T02:00:00-03:00",
-   "para": "2026-11-24T19:30:00-03:00",
-   "descricao": "Praticagem: atracação no berço 141 remarcada de 24/11 às 02:00 para 24/11 às 19:30"
   }
  ]
 }
