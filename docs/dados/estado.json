@@ -1,36 +1,36 @@
 {
- "gerado_em": "2026-12-15T13:04:29-03:00",
+ "gerado_em": "2026-12-15T14:04:30-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1239,
-  "quando": "2026-12-15T13:04:28-03:00",
+  "id": 1240,
+  "quando": "2026-12-15T14:04:29-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-15T13:06:00-03:00",
-  "navios_portal": 226,
+  "emissao_portal": "2026-12-15T14:06:00-03:00",
+  "navios_portal": 223,
   "navios_monitorados": 8,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-15T13:04:28-03:00",
- "emissao_portal": "2026-12-15T13:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-15T14:04:29-03:00",
+ "emissao_portal": "2026-12-15T14:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-15T13:00:00-03:00",
+  "atualizacao": "2026-12-15T14:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
    "loa": 115.0,
    "berco": 141,
-   "programacao": 81404,
    "calado_chegada": 6.7,
-   "calado_saida": 6.0,
+   "duv": "0587562026",
    "imo": "9342384",
    "embarcacao": "ISABELLA KOSAN",
-   "duv": "0587562026",
    "dwt": 8586.0,
+   "programacao": 81404,
    "marca_programacao": null,
+   "calado_saida": 6.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -78,14 +78,14 @@
   {
    "loa": 183.34,
    "berco": 141,
-   "programacao": 81420,
    "calado_chegada": 11.55,
-   "calado_saida": 9.5,
+   "duv": "0588232026",
    "imo": "9794446",
    "embarcacao": "STI JARDINS",
-   "duv": "0588232026",
    "dwt": 49990.0,
+   "programacao": 81420,
    "marca_programacao": null,
+   "calado_saida": 9.5,
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -149,14 +149,14 @@
   {
    "loa": 183.06,
    "berco": 141,
-   "programacao": 81453,
    "calado_chegada": 8.65,
-   "calado_saida": 8.0,
+   "duv": "0589712026",
    "imo": "9798375",
    "embarcacao": "AGIOI FANENDES",
-   "duv": "0589712026",
    "dwt": 49996.0,
+   "programacao": 81453,
    "marca_programacao": null,
+   "calado_saida": 8.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -204,14 +204,14 @@
   {
    "loa": 182.9,
    "berco": 141,
-   "programacao": 81483,
    "calado_chegada": 10.0,
-   "calado_saida": 9.0,
+   "duv": null,
    "imo": "1019773",
    "embarcacao": "AEGEAN C",
-   "duv": null,
    "dwt": 50158.6,
+   "programacao": 81483,
    "marca_programacao": null,
+   "calado_saida": 9.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -259,14 +259,14 @@
   {
    "loa": 119.95,
    "berco": 142,
-   "programacao": 81174,
    "calado_chegada": 7.0,
-   "calado_saida": 6.0,
+   "duv": null,
    "imo": "9759264",
    "embarcacao": "BUENA CONFIANZA",
-   "duv": null,
    "dwt": 8764.0,
+   "programacao": 81174,
    "marca_programacao": null,
+   "calado_saida": 6.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -314,12 +314,12 @@
   {
    "loa": 183.15,
    "berco": 142,
-   "programacao": 81465,
+   "duv": "0590462026",
    "imo": "9786217",
    "embarcacao": "MAERSK CYPRUS",
-   "saldo_total": 15232.0,
-   "duv": "0590462026",
+   "saldo_total": 15231.5,
    "dwt": 49919.4,
+   "programacao": 81465,
    "marca_programacao": null,
    "categoria": "atracado",
    "reatracacao": false,
@@ -332,23 +332,23 @@
      "mercadoria": "GASOLINAS",
      "atracacao": "2026-12-15T08:20:00-03:00",
      "chegada": "2026-12-14T22:48:00-03:00",
-     "janela_inicio": null,
-     "janela_fim": null,
-     "prancha": null,
+     "janela_inicio": "2026-12-15T08:20:00-03:00",
+     "janela_fim": "2026-12-16T12:20:00-03:00",
+     "prancha": 15000.0,
      "tons_dia": 0.0,
      "unidade": "t",
      "previsto": 15232.0,
-     "realizado": 0.0,
-     "saldo_operador": 15232.0
+     "realizado": 1.0,
+     "saldo_operador": 15231.5
     }
    ],
    "chegada": "2026-12-14T22:48:00-03:00",
    "atracacao": "2026-12-15T08:20:00-03:00",
    "eta": null,
    "etb": null,
-   "janela_inicio": null,
+   "janela_inicio": "2026-12-15T08:20:00-03:00",
    "desatracacao": null,
-   "janela_fim": null,
+   "janela_fim": "2026-12-16T12:20:00-03:00",
    "mercadoria": "GASOLINAS",
    "operadores": [
     "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA"
@@ -357,7 +357,7 @@
    "sentido": "Imp",
    "unidade": "t",
    "previsto": 15232.0,
-   "realizado": 0.0,
+   "realizado": 0.5,
    "marcos": {
     "eta_inicial": "2026-12-13T22:00:00-03:00",
     "eta": "2026-12-14T23:00:00-03:00",
@@ -371,7 +371,7 @@
     "chegada": "2026-12-14T22:48:00-03:00",
     "atracacao": "2026-12-15T08:20:00-03:00",
     "ultima_atracacao": "2026-12-15T08:20:00-03:00",
-    "realizado": 0.0
+    "realizado": 0.5
    },
    "primeira_vez": "2026-12-10T09:04:29-03:00",
    "manobras": [
@@ -409,7 +409,7 @@
    "desatracacao": "2026-12-13T06:30:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-15T13:04:28-03:00"
+   "ultima_vez": "2026-12-15T14:04:29-03:00"
   },
   {
    "programacao": 81444,
@@ -430,7 +430,7 @@
    "desatracacao": "2026-12-12T19:45:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-15T13:04:28-03:00"
+   "ultima_vez": "2026-12-15T14:04:29-03:00"
   },
   {
    "programacao": 81440,
