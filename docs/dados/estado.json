@@ -1,36 +1,36 @@
 {
- "gerado_em": "2026-12-15T14:04:30-03:00",
+ "gerado_em": "2026-12-15T15:04:29-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1240,
-  "quando": "2026-12-15T14:04:29-03:00",
+  "id": 1241,
+  "quando": "2026-12-15T15:04:28-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-15T14:06:00-03:00",
-  "navios_portal": 223,
-  "navios_monitorados": 8,
+  "emissao_portal": "2026-12-15T15:06:00-03:00",
+  "navios_portal": 225,
+  "navios_monitorados": 9,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-15T14:04:29-03:00",
- "emissao_portal": "2026-12-15T14:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-15T15:04:28-03:00",
+ "emissao_portal": "2026-12-15T15:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-15T14:00:00-03:00",
+  "atualizacao": "2026-12-15T15:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
    "loa": 115.0,
    "berco": 141,
-   "calado_chegada": 6.7,
-   "duv": "0587562026",
-   "imo": "9342384",
    "embarcacao": "ISABELLA KOSAN",
    "dwt": 8586.0,
-   "programacao": 81404,
-   "marca_programacao": null,
+   "imo": "9342384",
+   "duv": "0587562026",
    "calado_saida": 6.0,
+   "calado_chegada": 6.7,
+   "marca_programacao": null,
+   "programacao": 81404,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -78,14 +78,14 @@
   {
    "loa": 183.34,
    "berco": 141,
-   "calado_chegada": 11.55,
-   "duv": "0588232026",
-   "imo": "9794446",
    "embarcacao": "STI JARDINS",
    "dwt": 49990.0,
-   "programacao": 81420,
-   "marca_programacao": null,
+   "imo": "9794446",
+   "duv": "0588232026",
    "calado_saida": 9.5,
+   "calado_chegada": 11.55,
+   "marca_programacao": null,
+   "programacao": 81420,
    "categoria": "programado",
    "reatracacao": false,
    "cargas": [
@@ -149,14 +149,14 @@
   {
    "loa": 183.06,
    "berco": 141,
-   "calado_chegada": 8.65,
-   "duv": "0589712026",
-   "imo": "9798375",
    "embarcacao": "AGIOI FANENDES",
    "dwt": 49996.0,
-   "programacao": 81453,
-   "marca_programacao": null,
+   "imo": "9798375",
+   "duv": "0589712026",
    "calado_saida": 8.0,
+   "calado_chegada": 8.65,
+   "marca_programacao": null,
+   "programacao": 81453,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -204,14 +204,14 @@
   {
    "loa": 182.9,
    "berco": 141,
-   "calado_chegada": 10.0,
-   "duv": null,
-   "imo": "1019773",
    "embarcacao": "AEGEAN C",
    "dwt": 50158.6,
-   "programacao": 81483,
-   "marca_programacao": null,
+   "imo": "1019773",
+   "duv": null,
    "calado_saida": 9.0,
+   "calado_chegada": 10.0,
+   "marca_programacao": null,
+   "programacao": 81483,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -257,16 +257,71 @@
    "manobras": []
   },
   {
+   "loa": 183.0,
+   "berco": 141,
+   "embarcacao": "HORIZON EKAVI",
+   "dwt": 49999.0,
+   "imo": "9404223",
+   "duv": null,
+   "calado_saida": 8.5,
+   "calado_chegada": 11.6,
+   "marca_programacao": null,
+   "programacao": 81489,
+   "categoria": "esperado",
+   "reatracacao": false,
+   "cargas": [
+    {
+     "sentido": "Imp",
+     "agencia": "NORTH STAR",
+     "operador": "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA",
+     "mercadoria": "OLEO DIESEL",
+     "eta": "2026-12-25T07:00:00-03:00",
+     "janela_inicio": null,
+     "janela_fim": null,
+     "prancha": null,
+     "previsto": 30000.0,
+     "unidade": "t"
+    }
+   ],
+   "chegada": null,
+   "atracacao": null,
+   "eta": "2026-12-25T07:00:00-03:00",
+   "etb": null,
+   "janela_inicio": null,
+   "desatracacao": null,
+   "janela_fim": null,
+   "mercadoria": "OLEO DIESEL",
+   "operadores": [
+    "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA"
+   ],
+   "agencia": "NORTH STAR",
+   "sentido": "Imp",
+   "unidade": "t",
+   "previsto": 30000.0,
+   "realizado": null,
+   "marcos": {
+    "eta_inicial": "2026-12-25T07:00:00-03:00",
+    "eta": "2026-12-25T07:00:00-03:00",
+    "previsto": 30000.0,
+    "unidade": "t",
+    "visto_como": {
+     "esperado": "2026-12-15T15:04:28-03:00"
+    }
+   },
+   "primeira_vez": "2026-12-15T15:04:28-03:00",
+   "manobras": []
+  },
+  {
    "loa": 119.95,
    "berco": 142,
-   "calado_chegada": 7.0,
-   "duv": null,
-   "imo": "9759264",
    "embarcacao": "BUENA CONFIANZA",
    "dwt": 8764.0,
-   "programacao": 81174,
-   "marca_programacao": null,
+   "imo": "9759264",
+   "duv": null,
    "calado_saida": 6.0,
+   "calado_chegada": 7.0,
+   "marca_programacao": null,
+   "programacao": 81174,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -314,13 +369,13 @@
   {
    "loa": 183.15,
    "berco": 142,
-   "duv": "0590462026",
-   "imo": "9786217",
    "embarcacao": "MAERSK CYPRUS",
-   "saldo_total": 15231.5,
    "dwt": 49919.4,
-   "programacao": 81465,
+   "imo": "9786217",
+   "duv": "0590462026",
    "marca_programacao": null,
+   "saldo_total": 15231.5,
+   "programacao": 81465,
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -409,7 +464,7 @@
    "desatracacao": "2026-12-13T06:30:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-15T14:04:29-03:00"
+   "ultima_vez": "2026-12-15T15:04:28-03:00"
   },
   {
    "programacao": 81444,
@@ -425,12 +480,12 @@
    "agencia": "LACHMANN",
    "previsto": 28000.0,
    "unidade": "t",
-   "chegada": null,
+   "chegada": "2026-12-11T17:48:00-03:00",
    "atracacao": null,
    "desatracacao": "2026-12-12T19:45:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-15T14:04:29-03:00"
+   "ultima_vez": "2026-12-15T15:04:28-03:00"
   },
   {
    "programacao": 81440,
@@ -1852,6 +1907,16 @@
   }
  ],
  "eventos": [
+  {
+   "quando": "2026-12-15T15:04:28-03:00",
+   "programacao": 81489,
+   "embarcacao": "HORIZON EKAVI",
+   "berco": 141,
+   "tipo": "novo",
+   "de": null,
+   "para": "esperado",
+   "descricao": "HORIZON EKAVI entrou no line-up do berço 141 (Esperado)"
+  },
   {
    "quando": "2026-12-15T10:04:28-03:00",
    "programacao": 81465,
@@ -3841,16 +3906,6 @@
    "de": "programado",
    "para": "atracado",
    "descricao": "AEGEAN C atracou"
-  },
-  {
-   "quando": "2026-11-24T08:04:29-03:00",
-   "programacao": 81209,
-   "embarcacao": "AEGEAN C",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": null,
-   "para": "PREVISTA",
-   "descricao": "Praticagem: desatracação no berço 142 prevista para 26/11 às 08:00 (prevista)"
   }
  ]
 }
