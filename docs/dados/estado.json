@@ -1,36 +1,36 @@
 {
- "gerado_em": "2026-12-16T07:04:29-03:00",
+ "gerado_em": "2026-12-16T08:04:31-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1257,
-  "quando": "2026-12-16T07:04:28-03:00",
+  "id": 1258,
+  "quando": "2026-12-16T08:04:30-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-16T07:06:00-03:00",
+  "emissao_portal": "2026-12-16T08:06:00-03:00",
   "navios_portal": 232,
   "navios_monitorados": 6,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-16T07:04:28-03:00",
- "emissao_portal": "2026-12-16T07:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-16T08:04:30-03:00",
+ "emissao_portal": "2026-12-16T08:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-16T07:00:00-03:00",
+  "atualizacao": "2026-12-16T08:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "marca_programacao": null,
-   "calado_chegada": 6.7,
-   "embarcacao": "ISABELLA KOSAN",
    "programacao": 81404,
+   "calado_saida": 6.0,
    "duv": "0587562026",
+   "berco": 141,
+   "marca_programacao": null,
    "loa": 115.0,
    "imo": "9342384",
-   "berco": 141,
    "dwt": 8586.0,
-   "calado_saida": 6.0,
+   "embarcacao": "ISABELLA KOSAN",
+   "calado_chegada": 6.7,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -88,15 +88,15 @@
    ]
   },
   {
-   "marca_programacao": null,
-   "embarcacao": "STI JARDINS",
    "programacao": 81420,
    "duv": "0588232026",
+   "saldo_total": 48000.0,
+   "berco": 141,
+   "marca_programacao": null,
    "loa": 183.34,
    "imo": "9794446",
-   "berco": 141,
    "dwt": 49990.0,
-   "saldo_total": 48000.0,
+   "embarcacao": "STI JARDINS",
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -165,16 +165,16 @@
    ]
   },
   {
-   "marca_programacao": null,
-   "calado_chegada": 8.65,
-   "embarcacao": "AGIOI FANENDES",
    "programacao": 81453,
+   "calado_saida": 8.0,
    "duv": "0589712026",
+   "berco": 141,
+   "marca_programacao": null,
    "loa": 183.06,
    "imo": "9798375",
-   "berco": 141,
    "dwt": 49996.0,
-   "calado_saida": 8.0,
+   "embarcacao": "AGIOI FANENDES",
+   "calado_chegada": 8.65,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -220,16 +220,16 @@
    "manobras": []
   },
   {
-   "marca_programacao": null,
-   "calado_chegada": 10.0,
-   "embarcacao": "AEGEAN C",
    "programacao": 81483,
+   "calado_saida": 9.0,
    "duv": null,
+   "berco": 141,
+   "marca_programacao": null,
    "loa": 182.9,
    "imo": "1019773",
-   "berco": 141,
    "dwt": 50158.6,
-   "calado_saida": 9.0,
+   "embarcacao": "AEGEAN C",
+   "calado_chegada": 10.0,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -275,16 +275,16 @@
    "manobras": []
   },
   {
-   "marca_programacao": null,
-   "calado_chegada": 11.6,
-   "embarcacao": "HORIZON EKAVI",
    "programacao": 81489,
+   "calado_saida": 8.5,
    "duv": null,
+   "berco": 141,
+   "marca_programacao": null,
    "loa": 183.0,
    "imo": "9404223",
-   "berco": 141,
    "dwt": 49999.0,
-   "calado_saida": 8.5,
+   "embarcacao": "HORIZON EKAVI",
+   "calado_chegada": 11.6,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -330,15 +330,15 @@
    "manobras": []
   },
   {
-   "marca_programacao": null,
-   "embarcacao": "MAERSK CYPRUS",
    "programacao": 81465,
    "duv": "0590462026",
+   "saldo_total": 3671.5,
+   "berco": 142,
+   "marca_programacao": null,
    "loa": 183.15,
    "imo": "9786217",
-   "berco": 142,
    "dwt": 49919.4,
-   "saldo_total": 7514.5,
+   "embarcacao": "MAERSK CYPRUS",
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -353,11 +353,11 @@
      "janela_inicio": "2026-12-15T08:20:00-03:00",
      "janela_fim": "2026-12-16T12:20:00-03:00",
      "prancha": 15000.0,
-     "tons_dia": 7718.0,
+     "tons_dia": 11561.0,
      "unidade": "t",
      "previsto": 15232.0,
-     "realizado": 7718.0,
-     "saldo_operador": 7514.5
+     "realizado": 11561.0,
+     "saldo_operador": 3671.5
     }
    ],
    "chegada": "2026-12-14T22:48:00-03:00",
@@ -375,7 +375,7 @@
    "sentido": "Imp",
    "unidade": "t",
    "previsto": 15232.0,
-   "realizado": 7717.5,
+   "realizado": 11560.5,
    "marcos": {
     "eta_inicial": "2026-12-13T22:00:00-03:00",
     "eta": "2026-12-14T23:00:00-03:00",
@@ -389,7 +389,7 @@
     "chegada": "2026-12-14T22:48:00-03:00",
     "atracacao": "2026-12-15T08:20:00-03:00",
     "ultima_atracacao": "2026-12-15T08:20:00-03:00",
-    "realizado": 7717.5
+    "realizado": 11560.5
    },
    "primeira_vez": "2026-12-10T09:04:29-03:00",
    "manobras": [
