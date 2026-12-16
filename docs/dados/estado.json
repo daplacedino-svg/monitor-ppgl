@@ -1,36 +1,36 @@
 {
- "gerado_em": "2026-12-15T23:04:29-03:00",
+ "gerado_em": "2026-12-16T00:04:29-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1249,
-  "quando": "2026-12-15T23:04:27-03:00",
+  "id": 1250,
+  "quando": "2026-12-16T00:04:28-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-15T23:06:00-03:00",
+  "emissao_portal": "2026-12-16T00:06:00-03:00",
   "navios_portal": 233,
   "navios_monitorados": 7,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-15T23:04:27-03:00",
- "emissao_portal": "2026-12-15T23:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-16T00:04:28-03:00",
+ "emissao_portal": "2026-12-16T00:06:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-15T23:00:00-03:00",
+  "atualizacao": "2026-12-16T00:00:00-03:00",
   "erro": null
  },
  "navios": [
   {
+   "embarcacao": "ISABELLA KOSAN",
+   "calado_chegada": 6.7,
    "calado_saida": 6.0,
-   "dwt": 8586.0,
+   "duv": "0587562026",
    "marca_programacao": null,
    "programacao": 81404,
-   "berco": 141,
-   "calado_chegada": 6.7,
-   "loa": 115.0,
-   "duv": "0587562026",
-   "embarcacao": "ISABELLA KOSAN",
    "imo": "9342384",
+   "dwt": 8586.0,
+   "loa": 115.0,
+   "berco": 141,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -76,15 +76,15 @@
    "manobras": []
   },
   {
-   "dwt": 49990.0,
+   "embarcacao": "STI JARDINS",
+   "duv": "0588232026",
+   "saldo_total": 48000.0,
    "marca_programacao": null,
    "programacao": 81420,
-   "berco": 141,
-   "saldo_total": 48000.0,
-   "loa": 183.34,
-   "duv": "0588232026",
-   "embarcacao": "STI JARDINS",
    "imo": "9794446",
+   "dwt": 49990.0,
+   "loa": 183.34,
+   "berco": 141,
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -153,16 +153,16 @@
    ]
   },
   {
+   "embarcacao": "AGIOI FANENDES",
+   "calado_chegada": 8.65,
    "calado_saida": 8.0,
-   "dwt": 49996.0,
+   "duv": "0589712026",
    "marca_programacao": null,
    "programacao": 81453,
-   "berco": 141,
-   "calado_chegada": 8.65,
-   "loa": 183.06,
-   "duv": "0589712026",
-   "embarcacao": "AGIOI FANENDES",
    "imo": "9798375",
+   "dwt": 49996.0,
+   "loa": 183.06,
+   "berco": 141,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -208,16 +208,16 @@
    "manobras": []
   },
   {
+   "embarcacao": "AEGEAN C",
+   "calado_chegada": 10.0,
    "calado_saida": 9.0,
-   "dwt": 50158.6,
+   "duv": null,
    "marca_programacao": null,
    "programacao": 81483,
-   "berco": 141,
-   "calado_chegada": 10.0,
-   "loa": 182.9,
-   "duv": null,
-   "embarcacao": "AEGEAN C",
    "imo": "1019773",
+   "dwt": 50158.6,
+   "loa": 182.9,
+   "berco": 141,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -263,16 +263,16 @@
    "manobras": []
   },
   {
+   "embarcacao": "HORIZON EKAVI",
+   "calado_chegada": 11.6,
    "calado_saida": 8.5,
-   "dwt": 49999.0,
+   "duv": null,
    "marca_programacao": null,
    "programacao": 81489,
-   "berco": 141,
-   "calado_chegada": 11.6,
-   "loa": 183.0,
-   "duv": null,
-   "embarcacao": "HORIZON EKAVI",
    "imo": "9404223",
+   "dwt": 49999.0,
+   "loa": 183.0,
+   "berco": 141,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -318,15 +318,15 @@
    "manobras": []
   },
   {
-   "dwt": 49919.4,
+   "embarcacao": "MAERSK CYPRUS",
+   "duv": "0590462026",
+   "saldo_total": 10986.5,
    "marca_programacao": null,
    "programacao": 81465,
-   "berco": 142,
-   "saldo_total": 10986.5,
-   "loa": 183.15,
-   "duv": "0590462026",
-   "embarcacao": "MAERSK CYPRUS",
    "imo": "9786217",
+   "dwt": 49919.4,
+   "loa": 183.15,
+   "berco": 142,
    "categoria": "atracado",
    "reatracacao": false,
    "cargas": [
@@ -415,7 +415,7 @@
    "desatracacao": "2026-12-13T06:30:00-03:00",
    "espera_h": null,
    "estadia_berco_h": null,
-   "ultima_vez": "2026-12-15T23:04:27-03:00"
+   "ultima_vez": "2026-12-16T00:04:28-03:00"
   },
   {
    "programacao": 81444,
