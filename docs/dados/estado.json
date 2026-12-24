@@ -1,156 +1,36 @@
 {
- "gerado_em": "2026-12-16T19:04:31-03:00",
+ "gerado_em": "2026-12-24T09:10:11-03:00",
  "bercos": [
   141,
   142
  ],
  "ultima_coleta": {
-  "id": 1269,
-  "quando": "2026-12-16T19:04:29-03:00",
+  "id": 1270,
+  "quando": "2026-12-24T09:08:16-03:00",
   "sucesso": 1,
-  "emissao_portal": "2026-12-16T19:06:00-03:00",
-  "navios_portal": 238,
-  "navios_monitorados": 8,
+  "emissao_portal": "2026-12-24T09:12:00-03:00",
+  "navios_portal": 249,
+  "navios_monitorados": 11,
   "erro": null
  },
- "ultima_coleta_ok": "2026-12-16T19:04:29-03:00",
- "emissao_portal": "2026-12-16T19:06:00-03:00",
+ "ultima_coleta_ok": "2026-12-24T09:08:16-03:00",
+ "emissao_portal": "2026-12-24T09:12:00-03:00",
  "praticagem": {
-  "atualizacao": "2026-12-16T19:00:00-03:00",
+  "atualizacao": "2026-12-24T09:10:00-03:00",
   "erro": null
  },
  "navios": [
   {
-   "duv": "0588232026",
-   "marca_programacao": null,
-   "imo": "9794446",
-   "programacao": 81420,
    "berco": 141,
-   "saldo_total": 29100.0,
-   "dwt": 49990.0,
-   "embarcacao": "STI JARDINS",
-   "loa": 183.34,
-   "categoria": "atracado",
-   "reatracacao": false,
-   "cargas": [
-    {
-     "bordo": "BB",
-     "sentido": "Imp",
-     "agencia": "LACHMANN",
-     "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
-     "mercadoria": "OLEO DIESEL",
-     "atracacao": "2026-12-15T19:33:00-03:00",
-     "chegada": "2026-12-12T12:03:00-03:00",
-     "janela_inicio": "2026-12-15T19:33:00-03:00",
-     "janela_fim": "2026-12-19T04:05:00-03:00",
-     "prancha": 15000.0,
-     "tons_dia": 10600.0,
-     "unidade": "t",
-     "previsto": 48000.0,
-     "realizado": 18900.0,
-     "saldo_operador": 29100.0
-    }
-   ],
-   "chegada": "2026-12-12T12:03:00-03:00",
-   "atracacao": "2026-12-15T19:33:00-03:00",
-   "eta": null,
-   "etb": null,
-   "janela_inicio": "2026-12-15T19:33:00-03:00",
-   "desatracacao": null,
-   "janela_fim": "2026-12-19T04:05:00-03:00",
-   "mercadoria": "OLEO DIESEL",
-   "operadores": [
-    "PETROBRAS TRANSPORTE S.A - TRANSPETRO"
-   ],
-   "agencia": "LACHMANN",
-   "sentido": "Imp",
-   "unidade": "t",
-   "previsto": 48000.0,
-   "realizado": 18900.0,
-   "marcos": {
-    "eta_inicial": "2026-12-14T07:00:00-03:00",
-    "eta": "2026-12-14T07:00:00-03:00",
-    "previsto": 48000.0,
-    "unidade": "t",
-    "visto_como": {
-     "esperado": "2026-12-04T16:04:28-03:00",
-     "programado": "2026-12-14T08:52:18-03:00",
-     "atracado": "2026-12-15T21:04:27-03:00"
-    },
-    "chegada": "2026-12-12T12:03:00-03:00",
-    "atracacao": "2026-12-15T19:33:00-03:00",
-    "ultima_atracacao": "2026-12-15T19:33:00-03:00",
-    "realizado": 18900.0
-   },
-   "primeira_vez": "2026-12-04T16:04:28-03:00",
-   "manobras": []
-  },
-  {
-   "duv": "0589712026",
-   "marca_programacao": null,
-   "imo": "9798375",
-   "programacao": 81453,
-   "berco": 141,
-   "dwt": 49996.0,
-   "calado_chegada": 8.65,
-   "calado_saida": 8.0,
-   "embarcacao": "AGIOI FANENDES",
-   "loa": 183.06,
-   "categoria": "esperado",
-   "reatracacao": false,
-   "cargas": [
-    {
-     "sentido": "Imp",
-     "agencia": "NORTH STAR",
-     "operador": "TERIN",
-     "mercadoria": "OLEO DIESEL",
-     "eta": "2026-12-20T23:00:00-03:00",
-     "janela_inicio": null,
-     "janela_fim": null,
-     "prancha": null,
-     "previsto": 23286.0,
-     "unidade": "t"
-    }
-   ],
-   "chegada": null,
-   "atracacao": null,
-   "eta": "2026-12-20T23:00:00-03:00",
-   "etb": null,
-   "janela_inicio": null,
-   "desatracacao": null,
-   "janela_fim": null,
-   "mercadoria": "OLEO DIESEL",
-   "operadores": [
-    "TERIN"
-   ],
-   "agencia": "NORTH STAR",
-   "sentido": "Imp",
-   "unidade": "t",
-   "previsto": 23286.0,
-   "realizado": null,
-   "marcos": {
-    "eta_inicial": "2026-12-20T09:00:00-03:00",
-    "eta": "2026-12-20T23:00:00-03:00",
-    "previsto": 23286.0,
-    "unidade": "t",
-    "visto_como": {
-     "esperado": "2026-12-10T09:04:29-03:00"
-    }
-   },
-   "primeira_vez": "2026-12-10T09:04:29-03:00",
-   "manobras": []
-  },
-  {
-   "duv": null,
-   "marca_programacao": null,
-   "imo": "1019773",
-   "programacao": 81483,
-   "berco": 141,
-   "dwt": 50158.6,
    "calado_chegada": 10.0,
-   "calado_saida": 9.0,
+   "programacao": 81483,
+   "imo": "1019773",
    "embarcacao": "AEGEAN C",
    "loa": 182.9,
+   "calado_saida": 9.0,
+   "duv": "0600692026",
+   "dwt": 50158.6,
+   "marca_programacao": null,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -159,7 +39,7 @@
      "agencia": "LACHMANN",
      "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
      "mercadoria": "GASOLINAS",
-     "eta": "2026-12-20T07:00:00-03:00",
+     "eta": "2026-12-23T07:00:00-03:00",
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
@@ -169,7 +49,7 @@
    ],
    "chegada": null,
    "atracacao": null,
-   "eta": "2026-12-20T07:00:00-03:00",
+   "eta": "2026-12-23T07:00:00-03:00",
    "etb": null,
    "janela_inicio": null,
    "desatracacao": null,
@@ -185,7 +65,7 @@
    "realizado": null,
    "marcos": {
     "eta_inicial": "2026-12-20T07:00:00-03:00",
-    "eta": "2026-12-20T07:00:00-03:00",
+    "eta": "2026-12-23T07:00:00-03:00",
     "previsto": 20000.0,
     "unidade": "t",
     "visto_como": {
@@ -196,71 +76,102 @@
    "manobras": []
   },
   {
-   "duv": "0601332026",
-   "marca_programacao": null,
-   "imo": "9404223",
-   "programacao": 81489,
    "berco": 141,
-   "dwt": 49999.0,
    "calado_chegada": 11.6,
-   "calado_saida": 8.5,
+   "programacao": 81489,
+   "imo": "9404223",
    "embarcacao": "HORIZON EKAVI",
    "loa": 183.0,
-   "categoria": "esperado",
+   "calado_saida": 8.5,
+   "duv": "0601332026",
+   "dwt": 49999.0,
+   "marca_programacao": null,
+   "categoria": "programado",
    "reatracacao": false,
    "cargas": [
     {
+     "bordo": "QB",
+     "sentido": "Imp",
+     "agencia": "NORTH STAR",
+     "operador": "CATTALINI",
+     "mercadoria": "OLEO DIESEL",
+     "chegada": "2026-12-24T04:10:00-03:00",
+     "etb": null,
+     "janela_inicio": null,
+     "janela_fim": null,
+     "prancha": null,
+     "previsto": 20204.0,
+     "unidade": "t"
+    },
+    {
+     "bordo": "QB",
      "sentido": "Imp",
      "agencia": "NORTH STAR",
      "operador": "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA",
      "mercadoria": "OLEO DIESEL",
-     "eta": "2026-12-22T23:00:00-03:00",
+     "chegada": "2026-12-24T04:10:00-03:00",
+     "etb": null,
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
-     "previsto": 30000.0,
+     "previsto": 8907.0,
      "unidade": "t"
     }
    ],
-   "chegada": null,
+   "chegada": "2026-12-24T04:10:00-03:00",
    "atracacao": null,
-   "eta": "2026-12-22T23:00:00-03:00",
+   "eta": null,
    "etb": null,
    "janela_inicio": null,
    "desatracacao": null,
    "janela_fim": null,
    "mercadoria": "OLEO DIESEL",
    "operadores": [
+    "CATTALINI",
     "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA"
    ],
    "agencia": "NORTH STAR",
    "sentido": "Imp",
    "unidade": "t",
-   "previsto": 30000.0,
+   "previsto": 29111.0,
    "realizado": null,
    "marcos": {
     "eta_inicial": "2026-12-25T07:00:00-03:00",
     "eta": "2026-12-22T23:00:00-03:00",
-    "previsto": 30000.0,
+    "previsto": 29111.0,
     "unidade": "t",
     "visto_como": {
-     "esperado": "2026-12-15T15:04:28-03:00"
-    }
+     "esperado": "2026-12-15T15:04:28-03:00",
+     "programado": "2026-12-24T09:08:16-03:00"
+    },
+    "chegada": "2026-12-24T04:10:00-03:00"
    },
    "primeira_vez": "2026-12-15T15:04:28-03:00",
-   "manobras": []
+   "manobras": [
+    {
+     "quando": "2026-12-24T08:13:00-03:00",
+     "tipo": "atracacao",
+     "rotulo": "Atracação",
+     "codigo": "EA",
+     "berco": 141,
+     "bordo": "BB",
+     "local": "P2EXT BB",
+     "situacao": "EM ANDAMENTO",
+     "casou_por": "imo"
+    }
+   ]
   },
   {
-   "duv": null,
-   "marca_programacao": null,
-   "imo": "9794446",
-   "programacao": 81514,
    "berco": 141,
-   "dwt": 49990.0,
-   "calado_chegada": 10.0,
-   "calado_saida": 9.0,
+   "calado_chegada": 8.0,
+   "programacao": 81514,
+   "imo": "9794446",
    "embarcacao": "STI JARDINS",
    "loa": 183.34,
+   "calado_saida": 8.0,
+   "duv": "0606392026",
+   "dwt": 49990.0,
+   "marca_programacao": null,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
@@ -269,7 +180,7 @@
      "agencia": "LACHMANN",
      "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
      "mercadoria": "OLEO DIESEL",
-     "eta": "2026-12-25T07:00:00-03:00",
+     "eta": "2026-12-23T00:00:00-03:00",
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
@@ -279,7 +190,7 @@
    ],
    "chegada": null,
    "atracacao": null,
-   "eta": "2026-12-25T07:00:00-03:00",
+   "eta": "2026-12-23T00:00:00-03:00",
    "etb": null,
    "janela_inicio": null,
    "desatracacao": null,
@@ -295,7 +206,7 @@
    "realizado": null,
    "marcos": {
     "eta_inicial": "2026-12-25T07:00:00-03:00",
-    "eta": "2026-12-25T07:00:00-03:00",
+    "eta": "2026-12-23T00:00:00-03:00",
     "previsto": 28000.0,
     "unidade": "t",
     "visto_como": {
@@ -303,123 +214,240 @@
     }
    },
    "primeira_vez": "2026-12-16T17:04:28-03:00",
-   "manobras": [
-    {
-     "quando": "2026-12-17T07:00:00-03:00",
-     "tipo": "desatracacao",
-     "rotulo": "Desatracação",
-     "codigo": "DS",
-     "berco": 141,
-     "bordo": "BB",
-     "local": "P2EXT BB",
-     "situacao": "PREVISTA",
-     "casou_por": "imo"
-    }
-   ]
+   "manobras": []
   },
   {
-   "duv": "0587562026",
+   "berco": 141,
+   "programacao": 81528,
+   "imo": "9476812",
+   "embarcacao": "CHARLINE",
+   "loa": 183.2,
+   "duv": "0609062026",
+   "dwt": 50436.0,
    "marca_programacao": null,
-   "imo": "9342384",
-   "programacao": 81404,
-   "berco": 142,
-   "dwt": 8586.0,
-   "calado_chegada": 6.7,
-   "calado_saida": 6.0,
-   "embarcacao": "ISABELLA KOSAN",
-   "loa": 115.0,
-   "categoria": "programado",
-   "reatracacao": false,
+   "categoria": "ao_largo",
+   "reatracacao": true,
    "cargas": [
     {
-     "bordo": "BE",
-     "sentido": "Imp",
+     "bordo": "BB",
+     "sentido": "Exp",
      "agencia": "LACHMANN",
      "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
-     "mercadoria": "GLP",
-     "chegada": "2026-12-03T14:04:00-03:00",
-     "etb": null,
+     "mercadoria": "FUEL-OIL (OLEO COMBUSTIVEL)",
+     "atracacao": "2026-12-23T04:25:00-03:00",
+     "chegada": null,
+     "desatracacao": "2026-12-24T07:30:00-03:00",
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
-     "previsto": 4501.0,
-     "unidade": "t"
+     "previsto": 40000.0,
+     "unidade": "t",
+     "realizado": 20019.0,
+     "saldo_operador": 19981.0
     }
    ],
-   "chegada": "2026-12-03T14:04:00-03:00",
-   "atracacao": null,
+   "chegada": null,
+   "atracacao": "2026-12-23T04:25:00-03:00",
    "eta": null,
    "etb": null,
    "janela_inicio": null,
-   "desatracacao": null,
+   "desatracacao": "2026-12-24T07:30:00-03:00",
    "janela_fim": null,
-   "mercadoria": "GLP",
+   "mercadoria": "FUEL-OIL (OLEO COMBUSTIVEL)",
    "operadores": [
     "PETROBRAS TRANSPORTE S.A - TRANSPETRO"
    ],
    "agencia": "LACHMANN",
-   "sentido": "Imp",
+   "sentido": "Exp",
    "unidade": "t",
-   "previsto": 4501.0,
-   "realizado": null,
+   "previsto": 40000.0,
+   "realizado": 20019.0,
    "marcos": {
-    "eta_inicial": "2026-12-10T07:00:00-03:00",
-    "eta": "2026-12-17T10:00:00-03:00",
-    "previsto": 4501.0,
+    "desatracacao": "2026-12-24T07:30:00-03:00",
+    "atracacao": "2026-12-23T04:25:00-03:00",
+    "ultima_atracacao": "2026-12-23T04:25:00-03:00",
+    "previsto": 40000.0,
+    "realizado": 20019.0,
     "unidade": "t",
     "visto_como": {
-     "esperado": "2026-12-03T15:04:28-03:00",
-     "ao_largo": "2026-12-16T09:04:27-03:00",
-     "programado": "2026-12-16T13:04:28-03:00"
-    },
-    "chegada": "2026-12-03T14:04:00-03:00"
+     "ao_largo": "2026-12-24T09:08:16-03:00"
+    }
    },
-   "primeira_vez": "2026-12-03T15:04:28-03:00",
+   "primeira_vez": "2026-12-24T09:08:16-03:00",
    "manobras": [
     {
-     "quando": "2026-12-16T17:00:00-03:00",
-     "tipo": "atracacao",
-     "rotulo": "Atracação",
-     "codigo": "EA",
-     "berco": 142,
-     "bordo": "BE",
-     "local": "P2INT BE",
-     "situacao": "EM ANDAMENTO",
+     "quando": "2026-12-24T07:23:00-03:00",
+     "tipo": "desatracacao",
+     "rotulo": "Desatracação",
+     "codigo": "DF",
+     "berco": 141,
+     "bordo": "BB",
+     "local": "P2EXT BB/F72",
+     "situacao": "FINALIZADA",
      "casou_por": "imo"
     },
     {
-     "quando": "2026-12-18T18:00:00-03:00",
-     "tipo": "desatracacao",
-     "rotulo": "Desatracação",
-     "codigo": "DS",
+     "quando": "2026-12-30T10:00:00-03:00",
+     "tipo": "atracacao",
+     "rotulo": "Atracação",
+     "codigo": "AT",
      "berco": 142,
      "bordo": "BE",
-     "local": "P2INT BE",
+     "local": "F72/P2INT BE",
      "situacao": "PREVISTA",
      "casou_por": "imo"
     }
    ]
   },
   {
-   "duv": "0523062026",
+   "berco": 141,
+   "calado_chegada": 11.6,
+   "programacao": 81530,
+   "imo": "9447744",
+   "embarcacao": "CHAMPION CORNELIA",
+   "loa": 183.31,
+   "calado_saida": 8.5,
+   "duv": "0613412026",
+   "dwt": 49999.0,
    "marca_programacao": null,
-   "imo": "9956903",
-   "programacao": 81513,
-   "berco": 142,
-   "dwt": 22617.95,
-   "calado_chegada": 10.0,
-   "calado_saida": 9.0,
-   "embarcacao": "SPARROWHAWK",
-   "loa": 146.5,
    "categoria": "esperado",
    "reatracacao": false,
    "cargas": [
     {
      "sentido": "Imp",
+     "agencia": "GAC LOGISTICA DO BRASIL",
+     "operador": "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA",
+     "mercadoria": "OLEO DIESEL",
+     "eta": "2026-12-29T23:59:00-03:00",
+     "janela_inicio": null,
+     "janela_fim": null,
+     "prancha": null,
+     "previsto": 43728.0,
+     "unidade": "t"
+    }
+   ],
+   "chegada": null,
+   "atracacao": null,
+   "eta": "2026-12-29T23:59:00-03:00",
+   "etb": null,
+   "janela_inicio": null,
+   "desatracacao": null,
+   "janela_fim": null,
+   "mercadoria": "OLEO DIESEL",
+   "operadores": [
+    "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA"
+   ],
+   "agencia": "GAC LOGISTICA DO BRASIL",
+   "sentido": "Imp",
+   "unidade": "t",
+   "previsto": 43728.0,
+   "realizado": null,
+   "marcos": {
+    "eta_inicial": "2026-12-29T23:59:00-03:00",
+    "eta": "2026-12-29T23:59:00-03:00",
+    "previsto": 43728.0,
+    "unidade": "t",
+    "visto_como": {
+     "esperado": "2026-12-24T09:08:16-03:00"
+    }
+   },
+   "primeira_vez": "2026-12-24T09:08:16-03:00",
+   "manobras": []
+  },
+  {
+   "berco": 142,
+   "programacao": 81486,
+   "saldo_total": 1900.0,
+   "imo": "1082380",
+   "embarcacao": "BOW PLUTO",
+   "loa": 157.03,
+   "duv": "0598282026",
+   "dwt": 26350.0,
+   "marca_programacao": null,
+   "categoria": "atracado",
+   "reatracacao": false,
+   "cargas": [
+    {
+     "bordo": "BE",
+     "sentido": "Exp",
+     "agencia": "GRANEL",
+     "operador": "CATTALINI",
+     "mercadoria": "BIODIESEL E SUAS MISTURAS,C/ M",
+     "atracacao": "2026-12-22T07:15:00-03:00",
+     "chegada": null,
+     "janela_inicio": "2026-12-22T07:15:00-03:00",
+     "janela_fim": "2026-12-24T21:36:00-03:00",
+     "prancha": 5000.0,
+     "tons_dia": 6635.0,
+     "unidade": "t",
+     "previsto": 12000.0,
+     "realizado": 10100.0,
+     "saldo_operador": 1900.0
+    }
+   ],
+   "chegada": null,
+   "atracacao": "2026-12-22T07:15:00-03:00",
+   "eta": null,
+   "etb": null,
+   "janela_inicio": "2026-12-22T07:15:00-03:00",
+   "desatracacao": null,
+   "janela_fim": "2026-12-24T21:36:00-03:00",
+   "mercadoria": "BIODIESEL E SUAS MISTURAS,C/ M",
+   "operadores": [
+    "CATTALINI"
+   ],
+   "agencia": "GRANEL",
+   "sentido": "Exp",
+   "unidade": "t",
+   "previsto": 12000.0,
+   "realizado": 10100.0,
+   "marcos": {
+    "atracacao": "2026-12-22T07:15:00-03:00",
+    "ultima_atracacao": "2026-12-22T07:15:00-03:00",
+    "previsto": 12000.0,
+    "realizado": 10100.0,
+    "unidade": "t",
+    "visto_como": {
+     "atracado": "2026-12-24T09:08:16-03:00"
+    }
+   },
+   "primeira_vez": "2026-12-24T09:08:16-03:00",
+   "manobras": [
+    {
+     "quando": "2026-12-24T15:30:00-03:00",
+     "tipo": "desatracacao",
+     "rotulo": "Desatracação",
+     "codigo": "DS",
+     "berco": 142,
+     "bordo": "BE",
+     "local": "P2INT BE",
+     "situacao": "PREVISTA",
+     "casou_por": "imo"
+    }
+   ]
+  },
+  {
+   "berco": 142,
+   "calado_chegada": 10.0,
+   "programacao": 81513,
+   "imo": "9956903",
+   "embarcacao": "SPARROWHAWK",
+   "loa": 146.5,
+   "calado_saida": 9.0,
+   "duv": "0523062026",
+   "dwt": 22617.95,
+   "marca_programacao": null,
+   "categoria": "programado",
+   "reatracacao": false,
+   "cargas": [
+    {
+     "bordo": "QB",
+     "sentido": "Imp",
      "agencia": "ROCHAMAR",
      "operador": "CATTALINI",
      "mercadoria": "METANOL",
-     "eta": "2026-12-22T00:00:00-03:00",
+     "chegada": null,
+     "etb": null,
      "janela_inicio": null,
      "janela_fim": null,
      "prancha": null,
@@ -429,7 +457,7 @@
    ],
    "chegada": null,
    "atracacao": null,
-   "eta": "2026-12-22T00:00:00-03:00",
+   "eta": null,
    "etb": null,
    "janela_inicio": null,
    "desatracacao": null,
@@ -449,14 +477,256 @@
     "previsto": 12000.0,
     "unidade": "t",
     "visto_como": {
-     "esperado": "2026-12-16T16:04:28-03:00"
+     "esperado": "2026-12-16T16:04:28-03:00",
+     "programado": "2026-12-24T09:08:16-03:00"
     }
    },
    "primeira_vez": "2026-12-16T16:04:28-03:00",
    "manobras": []
+  },
+  {
+   "berco": 142,
+   "calado_chegada": 9.0,
+   "programacao": 81526,
+   "imo": "9143219",
+   "embarcacao": "BOW CECIL",
+   "loa": 183.1,
+   "calado_saida": 8.0,
+   "duv": "0607022026",
+   "dwt": 37369.0,
+   "marca_programacao": null,
+   "categoria": "esperado",
+   "reatracacao": false,
+   "cargas": [
+    {
+     "sentido": "Imp",
+     "agencia": "GRANEL",
+     "operador": "CATTALINI",
+     "mercadoria": "ALCOOL ETILICO",
+     "eta": "2027-01-08T19:00:00-03:00",
+     "janela_inicio": null,
+     "janela_fim": null,
+     "prancha": null,
+     "previsto": 4000.0,
+     "unidade": "t"
+    },
+    {
+     "sentido": "Imp",
+     "agencia": "GRANEL",
+     "operador": "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA",
+     "mercadoria": "ALCOOL ETILICO",
+     "eta": "2027-01-08T19:00:00-03:00",
+     "janela_inicio": null,
+     "janela_fim": null,
+     "prancha": null,
+     "previsto": 4000.0,
+     "unidade": "t"
+    }
+   ],
+   "chegada": null,
+   "atracacao": null,
+   "eta": "2027-01-08T19:00:00-03:00",
+   "etb": null,
+   "janela_inicio": null,
+   "desatracacao": null,
+   "janela_fim": null,
+   "mercadoria": "ALCOOL ETILICO",
+   "operadores": [
+    "CATTALINI",
+    "CBL - COMPANHIA BRASILEIRA DE LOGÍSTICA"
+   ],
+   "agencia": "GRANEL",
+   "sentido": "Imp",
+   "unidade": "t",
+   "previsto": 8000.0,
+   "realizado": null,
+   "marcos": {
+    "eta_inicial": "2027-01-08T19:00:00-03:00",
+    "eta": "2027-01-08T19:00:00-03:00",
+    "previsto": 8000.0,
+    "unidade": "t",
+    "visto_como": {
+     "esperado": "2026-12-24T09:08:16-03:00"
+    }
+   },
+   "primeira_vez": "2026-12-24T09:08:16-03:00",
+   "manobras": []
+  },
+  {
+   "berco": 142,
+   "calado_chegada": 9.0,
+   "programacao": 81592,
+   "imo": "9342384",
+   "embarcacao": "ISABELLA KOSAN",
+   "loa": 115.0,
+   "calado_saida": 7.0,
+   "duv": "0615042026",
+   "dwt": 8586.0,
+   "marca_programacao": null,
+   "categoria": "esperado",
+   "reatracacao": false,
+   "cargas": [
+    {
+     "sentido": "Imp",
+     "agencia": "LACHMANN",
+     "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
+     "mercadoria": "GLP",
+     "eta": "2026-12-24T07:00:00-03:00",
+     "janela_inicio": null,
+     "janela_fim": null,
+     "prancha": null,
+     "previsto": 5000.0,
+     "unidade": "t"
+    }
+   ],
+   "chegada": null,
+   "atracacao": null,
+   "eta": "2026-12-24T07:00:00-03:00",
+   "etb": null,
+   "janela_inicio": null,
+   "desatracacao": null,
+   "janela_fim": null,
+   "mercadoria": "GLP",
+   "operadores": [
+    "PETROBRAS TRANSPORTE S.A - TRANSPETRO"
+   ],
+   "agencia": "LACHMANN",
+   "sentido": "Imp",
+   "unidade": "t",
+   "previsto": 5000.0,
+   "realizado": null,
+   "marcos": {
+    "eta_inicial": "2026-12-24T07:00:00-03:00",
+    "eta": "2026-12-24T07:00:00-03:00",
+    "previsto": 5000.0,
+    "unidade": "t",
+    "visto_como": {
+     "esperado": "2026-12-24T09:08:16-03:00"
+    }
+   },
+   "primeira_vez": "2026-12-24T09:08:16-03:00",
+   "manobras": []
+  },
+  {
+   "berco": 142,
+   "calado_chegada": 8.0,
+   "programacao": 81593,
+   "imo": "9865764",
+   "embarcacao": "WITHAM",
+   "loa": 183.06,
+   "calado_saida": 7.0,
+   "duv": null,
+   "dwt": 49999.0,
+   "marca_programacao": null,
+   "categoria": "esperado",
+   "reatracacao": false,
+   "cargas": [
+    {
+     "sentido": "Imp",
+     "agencia": "LACHMANN",
+     "operador": "PETROBRAS TRANSPORTE S.A - TRANSPETRO",
+     "mercadoria": "FUEL-OIL (OLEO COMBUSTIVEL)",
+     "eta": "2026-12-31T07:00:00-03:00",
+     "janela_inicio": null,
+     "janela_fim": null,
+     "prancha": null,
+     "previsto": 10000.0,
+     "unidade": "t"
+    }
+   ],
+   "chegada": null,
+   "atracacao": null,
+   "eta": "2026-12-31T07:00:00-03:00",
+   "etb": null,
+   "janela_inicio": null,
+   "desatracacao": null,
+   "janela_fim": null,
+   "mercadoria": "FUEL-OIL (OLEO COMBUSTIVEL)",
+   "operadores": [
+    "PETROBRAS TRANSPORTE S.A - TRANSPETRO"
+   ],
+   "agencia": "LACHMANN",
+   "sentido": "Imp",
+   "unidade": "t",
+   "previsto": 10000.0,
+   "realizado": null,
+   "marcos": {
+    "eta_inicial": "2026-12-31T07:00:00-03:00",
+    "eta": "2026-12-31T07:00:00-03:00",
+    "previsto": 10000.0,
+    "unidade": "t",
+    "visto_como": {
+     "esperado": "2026-12-24T09:08:16-03:00"
+    }
+   },
+   "primeira_vez": "2026-12-24T09:08:16-03:00",
+   "manobras": []
   }
  ],
  "historico": [
+  {
+   "programacao": 81404,
+   "embarcacao": "ISABELLA KOSAN",
+   "imo": "9342384",
+   "berco": 142,
+   "situacao": "removido",
+   "mercadoria": "GLP",
+   "sentido": "Imp",
+   "operadores": [
+    "PETROBRAS TRANSPORTE S.A - TRANSPETRO"
+   ],
+   "agencia": "LACHMANN",
+   "previsto": 4501.0,
+   "unidade": "t",
+   "chegada": "2026-12-03T14:04:00-03:00",
+   "atracacao": null,
+   "desatracacao": null,
+   "espera_h": null,
+   "estadia_berco_h": null,
+   "ultima_vez": "2026-12-24T09:08:16-03:00"
+  },
+  {
+   "programacao": 81420,
+   "embarcacao": "STI JARDINS",
+   "imo": "9794446",
+   "berco": 141,
+   "situacao": "removido",
+   "mercadoria": "OLEO DIESEL",
+   "sentido": "Imp",
+   "operadores": [
+    "PETROBRAS TRANSPORTE S.A - TRANSPETRO"
+   ],
+   "agencia": "LACHMANN",
+   "previsto": 48000.0,
+   "unidade": "t",
+   "chegada": "2026-12-12T12:03:00-03:00",
+   "atracacao": "2026-12-15T19:33:00-03:00",
+   "desatracacao": null,
+   "espera_h": 79.5,
+   "estadia_berco_h": null,
+   "ultima_vez": "2026-12-24T09:08:16-03:00"
+  },
+  {
+   "programacao": 81453,
+   "embarcacao": "AGIOI FANENDES",
+   "imo": "9798375",
+   "berco": 141,
+   "situacao": "despachado",
+   "mercadoria": "OLEO DIESEL",
+   "sentido": "Imp",
+   "operadores": [
+    "TERIN"
+   ],
+   "agencia": "NORTH STAR",
+   "previsto": 23286.0,
+   "unidade": "t",
+   "chegada": "2026-12-21T02:54:00-03:00",
+   "atracacao": null,
+   "desatracacao": "2026-12-22T20:00:00-03:00",
+   "espera_h": null,
+   "estadia_berco_h": null,
+   "ultima_vez": "2026-12-24T09:08:16-03:00"
+  },
   {
    "programacao": 81465,
    "embarcacao": "MAERSK CYPRUS",
@@ -1961,6 +2231,156 @@
   }
  ],
  "eventos": [
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81528,
+   "embarcacao": "CHARLINE",
+   "berco": 142,
+   "tipo": "manobra",
+   "de": null,
+   "para": "PREVISTA",
+   "descricao": "Praticagem: atracação no berço 142 prevista para 30/12 às 10:00 (prevista)"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81486,
+   "embarcacao": "BOW PLUTO",
+   "berco": 142,
+   "tipo": "manobra",
+   "de": null,
+   "para": "PREVISTA",
+   "descricao": "Praticagem: desatracação no berço 142 prevista para 24/12 às 15:30 (prevista)"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81489,
+   "embarcacao": "HORIZON EKAVI",
+   "berco": 141,
+   "tipo": "manobra",
+   "de": null,
+   "para": "EM ANDAMENTO",
+   "descricao": "Praticagem: atracação no berço 141 prevista para 24/12 às 08:13 (em andamento)"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81528,
+   "embarcacao": "CHARLINE",
+   "berco": 141,
+   "tipo": "manobra",
+   "de": null,
+   "para": "FINALIZADA",
+   "descricao": "Praticagem: desatracação no berço 141 prevista para 24/12 às 07:23 (finalizada)"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81420,
+   "embarcacao": "STI JARDINS",
+   "berco": 141,
+   "tipo": "removido",
+   "de": "atracado",
+   "para": null,
+   "descricao": "STI JARDINS saiu do line-up sem aparecer como despachado"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81404,
+   "embarcacao": "ISABELLA KOSAN",
+   "berco": 142,
+   "tipo": "removido",
+   "de": "programado",
+   "para": null,
+   "descricao": "ISABELLA KOSAN saiu do line-up sem aparecer como despachado"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81453,
+   "embarcacao": "AGIOI FANENDES",
+   "berco": 141,
+   "tipo": "status",
+   "de": "esperado",
+   "para": "despachado",
+   "descricao": "AGIOI FANENDES desatracou / despachado"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81592,
+   "embarcacao": "ISABELLA KOSAN",
+   "berco": 142,
+   "tipo": "novo",
+   "de": null,
+   "para": "esperado",
+   "descricao": "ISABELLA KOSAN entrou no line-up do berço 142 (Esperado)"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81530,
+   "embarcacao": "CHAMPION CORNELIA",
+   "berco": 141,
+   "tipo": "novo",
+   "de": null,
+   "para": "esperado",
+   "descricao": "CHAMPION CORNELIA entrou no line-up do berço 141 (Esperado)"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81593,
+   "embarcacao": "WITHAM",
+   "berco": 142,
+   "tipo": "novo",
+   "de": null,
+   "para": "esperado",
+   "descricao": "WITHAM entrou no line-up do berço 142 (Esperado)"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81526,
+   "embarcacao": "BOW CECIL",
+   "berco": 142,
+   "tipo": "novo",
+   "de": null,
+   "para": "esperado",
+   "descricao": "BOW CECIL entrou no line-up do berço 142 (Esperado)"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81528,
+   "embarcacao": "CHARLINE",
+   "berco": 141,
+   "tipo": "novo",
+   "de": null,
+   "para": "ao_largo",
+   "descricao": "CHARLINE entrou no line-up do berço 141 (Ao largo (reatracação))"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81489,
+   "embarcacao": "HORIZON EKAVI",
+   "berco": 141,
+   "tipo": "status",
+   "de": "esperado",
+   "para": "programado",
+   "descricao": "HORIZON EKAVI foi programado para atracação"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81513,
+   "embarcacao": "SPARROWHAWK",
+   "berco": 142,
+   "tipo": "status",
+   "de": "esperado",
+   "para": "programado",
+   "descricao": "SPARROWHAWK foi programado para atracação"
+  },
+  {
+   "quando": "2026-12-24T09:08:16-03:00",
+   "programacao": 81486,
+   "embarcacao": "BOW PLUTO",
+   "berco": 142,
+   "tipo": "novo",
+   "de": null,
+   "para": "atracado",
+   "descricao": "BOW PLUTO entrou no line-up do berço 142 (Atracado)"
+  },
   {
    "quando": "2026-12-16T19:04:29-03:00",
    "programacao": 81404,
@@ -3810,156 +4230,6 @@
    "de": "atracado",
    "para": "despachado",
    "descricao": "GAZ SYNERGY desatracou / despachado"
-  },
-  {
-   "quando": "2026-11-28T13:00:17-03:00",
-   "programacao": 81367,
-   "embarcacao": "PS SINGAPORE",
-   "berco": 141,
-   "tipo": "novo",
-   "de": null,
-   "para": "esperado",
-   "descricao": "PS SINGAPORE entrou no line-up do berço 141 (Esperado)"
-  },
-  {
-   "quando": "2026-11-28T13:00:17-03:00",
-   "programacao": 81301,
-   "embarcacao": "WITHAM",
-   "berco": 141,
-   "tipo": "berco",
-   "de": "142",
-   "para": "141",
-   "descricao": "WITHAM mudou do berço 142 para o 141"
-  },
-  {
-   "quando": "2026-11-28T13:00:17-03:00",
-   "programacao": 81301,
-   "embarcacao": "WITHAM",
-   "berco": 141,
-   "tipo": "status",
-   "de": "ao_largo",
-   "para": "programado",
-   "descricao": "WITHAM foi programado para atracação"
-  },
-  {
-   "quando": "2026-11-28T13:00:17-03:00",
-   "programacao": 81332,
-   "embarcacao": "CRISTALLINA",
-   "berco": 142,
-   "tipo": "status",
-   "de": "esperado",
-   "para": "programado",
-   "descricao": "CRISTALLINA foi programado para atracação"
-  },
-  {
-   "quando": "2026-11-28T09:04:28-03:00",
-   "programacao": 81214,
-   "embarcacao": "GAZ SYNERGY",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": "PREVISTA",
-   "para": "A CONFIRMAR",
-   "descricao": "Praticagem: desatracação no berço 142 de 28/11 às 14:30 agora está a confirmar"
-  },
-  {
-   "quando": "2026-11-28T09:04:28-03:00",
-   "programacao": 81214,
-   "embarcacao": "GAZ SYNERGY",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": "2026-11-28T15:00:00-03:00",
-   "para": "2026-11-28T14:30:00-03:00",
-   "descricao": "Praticagem: desatracação no berço 142 remarcada de 28/11 às 15:00 para 28/11 às 14:30"
-  },
-  {
-   "quando": "2026-11-28T09:04:28-03:00",
-   "programacao": 81288,
-   "embarcacao": "STI JARDINS",
-   "berco": 141,
-   "tipo": "status",
-   "de": "programado",
-   "para": "atracado",
-   "descricao": "STI JARDINS atracou"
-  },
-  {
-   "quando": "2026-11-28T06:04:27-03:00",
-   "programacao": 81288,
-   "embarcacao": "STI JARDINS",
-   "berco": 141,
-   "tipo": "manobra",
-   "de": "PRÁTICO NA LANCHA",
-   "para": "EM ANDAMENTO",
-   "descricao": "Praticagem: atracação no berço 141 de 28/11 às 05:05 agora está em andamento"
-  },
-  {
-   "quando": "2026-11-28T06:04:27-03:00",
-   "programacao": 81288,
-   "embarcacao": "STI JARDINS",
-   "berco": 141,
-   "tipo": "manobra",
-   "de": "2026-11-28T05:00:00-03:00",
-   "para": "2026-11-28T05:05:00-03:00",
-   "descricao": "Praticagem: atracação no berço 141 remarcada de 28/11 às 05:00 para 28/11 às 05:05"
-  },
-  {
-   "quando": "2026-11-28T05:04:27-03:00",
-   "programacao": 81288,
-   "embarcacao": "STI JARDINS",
-   "berco": 141,
-   "tipo": "manobra",
-   "de": null,
-   "para": "PREVISTA",
-   "descricao": "Praticagem: desatracação no berço 141 prevista para 30/11 às 07:00 (prevista)"
-  },
-  {
-   "quando": "2026-11-28T05:04:27-03:00",
-   "programacao": 81288,
-   "embarcacao": "STI JARDINS",
-   "berco": 141,
-   "tipo": "manobra",
-   "de": "CONFIRMADA",
-   "para": "PRÁTICO NA LANCHA",
-   "descricao": "Praticagem: atracação no berço 141 de 28/11 às 05:00 agora está prático na lancha"
-  },
-  {
-   "quando": "2026-11-28T04:04:27-03:00",
-   "programacao": 81288,
-   "embarcacao": "STI JARDINS",
-   "berco": 141,
-   "tipo": "manobra",
-   "de": "A CONFIRMAR",
-   "para": "CONFIRMADA",
-   "descricao": "Praticagem: atracação no berço 141 de 28/11 às 05:00 agora está confirmada"
-  },
-  {
-   "quando": "2026-11-27T23:25:23-03:00",
-   "programacao": 81214,
-   "embarcacao": "GAZ SYNERGY",
-   "berco": 142,
-   "tipo": "manobra",
-   "de": null,
-   "para": "PREVISTA",
-   "descricao": "Praticagem: desatracação no berço 142 prevista para 28/11 às 15:00 (prevista)"
-  },
-  {
-   "quando": "2026-11-27T23:25:23-03:00",
-   "programacao": 81301,
-   "embarcacao": "WITHAM",
-   "berco": 142,
-   "tipo": "status",
-   "de": "esperado",
-   "para": "ao_largo",
-   "descricao": "WITHAM chegou e está fundeado ao largo"
-  },
-  {
-   "quando": "2026-11-27T23:25:23-03:00",
-   "programacao": 81288,
-   "embarcacao": "STI JARDINS",
-   "berco": 141,
-   "tipo": "status",
-   "de": "esperado",
-   "para": "programado",
-   "descricao": "STI JARDINS foi programado para atracação"
   }
  ]
 }
